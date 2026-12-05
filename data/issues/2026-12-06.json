@@ -1,0 +1,5112 @@
+{
+ "issue": "2026-12-06",
+ "window": [
+  "2026-11-08",
+  "2026-12-05"
+ ],
+ "n_candidates": 609,
+ "n_included": 61,
+ "must_read": [
+  "43111830",
+  "43131056",
+  "43107095",
+  "43133784",
+  "43111169"
+ ],
+ "researchers_pick": [
+  "43117735",
+  "43131735",
+  "43131736"
+ ],
+ "pocus": [
+  "43108485",
+  "43126678"
+ ],
+ "ai": [
+  "43111169",
+  "43114152",
+  "43116758"
+ ],
+ "papers": [
+  {
+   "pmid": "43131056",
+   "title": "ISPAD Clinical Practice Consensus Guidelines 2026: Diabetic Ketoacidosis and Hyperglycemic Hyperosmolar State.",
+   "journal": "Horm Res Paediatr",
+   "journal_full": "Hormone research in paediatrics",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "keywords": [],
+   "language": "eng",
+   "authors": [
+    {
+     "name": "Glaser N",
+     "affiliation": ""
+    },
+    {
+     "name": "Novoa-Medina Y",
+     "affiliation": ""
+    },
+    {
+     "name": "Alonso GT",
+     "affiliation": ""
+    },
+    {
+     "name": "Fraser D",
+     "affiliation": ""
+    },
+    {
+     "name": "Marks BE",
+     "affiliation": ""
+    },
+    {
+     "name": "Neuman V",
+     "affiliation": ""
+    },
+    {
+     "name": "Piloya-Were T",
+     "affiliation": ""
+    },
+    {
+     "name": "Svensson J",
+     "affiliation": ""
+    },
+    {
+     "name": "Zorron M",
+     "affiliation": ""
+    },
+    {
+     "name": "Priyambada L",
+     "affiliation": ""
+    }
+   ],
+   "doi": "10.1159/hrp/adaag078",
+   "pmcid": "",
+   "entry_date": "2026-12-03",
+   "had_abstract": true,
+   "include": true,
+   "ed_link": "children presenting to the ED with diabetic ketoacidosis or hyperglycemic hyperosmolar state",
+   "exclude_reason": "",
+   "topics": [
+    "other"
+   ],
+   "design": "guideline",
+   "multicenter": false,
+   "pocus": false,
+   "ai": false,
+   "clinical": {
+    "impact": 4,
+    "evidence": 3,
+    "relevance": 2,
+    "novelty": 0,
+    "rationale": "Updated ISPAD guideline provides direct management recommendations for DKA and HHS in children, a common ED presentation.",
+    "total": 9
+   },
+   "research": {
+    "method_novelty": 1,
+    "question_novelty": 1,
+    "rigor": 2,
+    "generativity": 0,
+    "rationale": "Guideline update with limited methodological novelty for researchers.",
+    "total": 4
+   },
+   "one_line": "Updated ISPAD guideline expands DKA treatment options, fluid choices for HHS, and CGM use during pediatric DKA management.",
+   "summary": {
+    "why_it_matters": "DKA and HHS are common pediatric ED presentations; this guideline directly informs initial assessment, fluid and insulin management, and monitoring.",
+    "design": "International consensus clinical practice guideline from ISPAD, updating the 2022 version.",
+    "key_findings": "Expanded DKA treatment based on biochemical presentation (mild, hyperosmolar DKA), broader fluid options for HHS (0.45-0.9% saline), pH cutoff for HHS aligned to adult criteria (>7.30), CGM as a complementary glucose monitoring tool, and early basal insulin during IV insulin infusion to ease transition to subcutaneous insulin.",
+    "bottom_line": "Clinicians managing pediatric DKA/HHS in the ED should incorporate these updated recommendations into protocols."
+   },
+   "methods_note": null
+  },
+  {
+   "pmid": "43111830",
+   "title": "World Health Organization Emergency Care Toolkit Implementation in Ethiopian Hospitals: A Stepped-Wedge Cluster Randomized Clinical Trial.",
+   "journal": "JAMA Netw Open",
+   "journal_full": "JAMA network open",
+   "pub_types": [
+    "Journal Article",
+    "Randomized Controlled Trial"
+   ],
+   "mesh": [
+    "Humans",
+    "Ethiopia",
+    "World Health Organization",
+    "Female",
+    "Male",
+    "Adult",
+    "Emergency Medical Services",
+    "Emergency Service, Hospital",
+    "Cross-Over Studies",
+    "Resource-Limited Settings",
+    "Middle Aged",
+    "Child",
+    "Infant"
+   ],
+   "keywords": [],
+   "language": "eng",
+   "authors": [
+    {
+     "name": "Firew T",
+     "affiliation": "King Faisal Hospital Rwanda and Africa Health Sciences University, Kigali, Rwanda."
+    },
+    {
+     "name": "Mengistu G",
+     "affiliation": "Ministry of Health of Ethiopia, Addis Ababa, Ethiopia."
+    },
+    {
+     "name": "Gebreyesus A",
+     "affiliation": "Ministry of Health of Ethiopia, Addis Ababa, Ethiopia."
+    },
+    {
+     "name": "Safewo A",
+     "affiliation": "Ministry of Health of Ethiopia, Addis Ababa, Ethiopia."
+    },
+    {
+     "name": "Yegele KT",
+     "affiliation": "St Paul's Hospital Millennium Medical College, Addis Ababa, Ethiopia."
+    },
+    {
+     "name": "Sultan M",
+     "affiliation": "Ministry of Health Rwanda, Kigali, Rwanda."
+    },
+    {
+     "name": "Leu CS",
+     "affiliation": "Columbia University, New York, New York."
+    },
+    {
+     "name": "Han J",
+     "affiliation": "Columbia University, New York, New York."
+    },
+    {
+     "name": "Patel S",
+     "affiliation": "Department of Emergency Medicine, University of Florida College of Medicine-Jacksonville, Jacksonville."
+    }
+   ],
+   "doi": "10.1001/jamanetworkopen.2026.44110",
+   "pmcid": "PMC13821350",
+   "entry_date": "2026-11-30",
+   "had_abstract": true,
+   "include": true,
+   "ed_link": "children and adults presenting to emergency departments in Ethiopian primary hospitals during implementation of the WHO Emergency Care Toolkit",
+   "topics": [
+    "ed_operations_quality",
+    "resuscitation_critical"
+   ],
+   "design": "rct",
+   "multicenter": true,
+   "pocus": false,
+   "ai": false,
+   "clinical": {
+    "impact": 3,
+    "evidence": 2,
+    "relevance": 2,
+    "novelty": 1,
+    "rationale": "A pragmatic cluster RCT showing meaningful ED process improvements from a scalable systems intervention, though mortality did not change.",
+    "total": 8
+   },
+   "research": {
+    "method_novelty": 3,
+    "question_novelty": 3,
+    "rigor": 2,
+    "generativity": 1,
+    "rationale": "Stepped-wedge cluster randomized design is uncommon in PEM and provides a rigorous template for evaluating ED system-level interventions.",
+    "total": 9
+   },
+   "one_line": "WHO Emergency Care Toolkit improved oxygen administration, resuscitation bay use, and mental status documentation in Ethiopian EDs, but not mortality.",
+   "summary": {
+    "why_it_matters": "This cluster randomized trial tests a low-cost WHO emergency care package in real primary hospital EDs, including children, and shows it can improve critical process measures.",
+    "design": "Stepped-wedge cluster randomized trial across 10 Ethiopian primary hospitals, including 76,749 ED patients.",
+    "key_findings": "Oxygen administration improved at 3 months (OR 1.88), resuscitation bay placement (OR 4.82) and mental status documentation (OR 9.01) improved at 6 months. In-hospital mortality did not change significantly (0.39% to 0.31%).",
+    "bottom_line": "The WHO Emergency Care Toolkit improved several emergency care processes in resource-limited hospitals, though mortality reduction was not demonstrated."
+   },
+   "methods_note": "Stepped-wedge cluster randomized trial in 10 Ethiopian primary hospitals."
+  },
+  {
+   "pmid": "43107095",
+   "title": "Pocket mask versus face shield ventilation by laypersons during simulated pediatric CPR: a randomized crossover study.",
+   "journal": "Resusc Plus",
+   "journal_full": "Resuscitation plus",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "keywords": [
+    "Cardiopulmonary resuscitation",
+    "Expired air ventilation",
+    "Lay rescuer",
+    "Pediatric resuscitation",
+    "Pocket mask",
+    "Rescue breathing",
+    "Simulation"
+   ],
+   "language": "eng",
+   "authors": [
+    {
+     "name": "Tokioka K",
+     "affiliation": "Department of Emergency, Critical Care, and Disaster Medicine, Faculty of Medicine, Dentistry, and Pharmaceutical Sciences, Okayama University, Okayama, Japan."
+    },
+    {
+     "name": "Obara T",
+     "affiliation": "Department of Emergency, Critical Care, and Disaster Medicine, Faculty of Medicine, Dentistry, and Pharmaceutical Sciences, Okayama University, Okayama, Japan."
+    },
+    {
+     "name": "Hongo T",
+     "affiliation": "Department of Emergency, Critical Care, and Disaster Medicine, Faculty of Medicine, Dentistry, and Pharmaceutical Sciences, Okayama University, Okayama, Japan."
+    },
+    {
+     "name": "Tsukahara K",
+     "affiliation": "Department of Emergency, Critical Care, and Disaster Medicine, Faculty of Medicine, Dentistry, and Pharmaceutical Sciences, Okayama University, Okayama, Japan."
+    },
+    {
+     "name": "Yumoto T",
+     "affiliation": "Department of Emergency, Critical Care, and Disaster Medicine, Faculty of Medicine, Dentistry, and Pharmaceutical Sciences, Okayama University, Okayama, Japan."
+    },
+    {
+     "name": "Naito H",
+     "affiliation": "Department of Emergency, Critical Care, and Disaster Medicine, Faculty of Medicine, Dentistry, and Pharmaceutical Sciences, Okayama University, Okayama, Japan."
+    },
+    {
+     "name": "Nakao A",
+     "affiliation": "Department of Emergency, Critical Care, and Disaster Medicine, Faculty of Medicine, Dentistry, and Pharmaceutical Sciences, Okayama University, Okayama, Japan."
+    },
+    {
+     "name": "Nojima T",
+     "affiliation": "Department of Emergency, Critical Care, and Disaster Medicine, Faculty of Medicine, Dentistry, and Pharmaceutical Sciences, Okayama University, Okayama, Japan."
+    }
+   ],
+   "doi": "10.1016/j.resplu.2026.101556",
+   "pmcid": "PMC13815627",
+   "entry_date": "2026-11-29",
+   "had_abstract": true,
+   "include": true,
+   "ed_link": "layperson ventilation during pediatric cardiac arrest, relevant to prehospital and ED resuscitation",
+   "exclude_reason": "",
+   "topics": [
+    "resuscitation_critical"
+   ],
+   "design": "rct",
+   "multicenter": false,
+   "pocus": false,
+   "ai": false,
+   "clinical": {
+    "impact": 2,
+    "evidence": 2,
+    "relevance": 2,
+    "novelty": 1,
+    "rationale": "Simulation RCT comparing ventilation devices for pediatric CPR; supports device choice for lay rescuers.",
+    "total": 7
+   },
+   "research": {
+    "method_novelty": 1,
+    "question_novelty": 2,
+    "rigor": 2,
+    "generativity": 1,
+    "rationale": "Crossover design with adequate sample; novel comparison in pediatric simulation; suggests real-world follow-up.",
+    "total": 6
+   },
+   "one_line": "In simulated pediatric CPR, laypersons achieved adequate ventilation more often with a pocket mask than a face shield.",
+   "summary": {
+    "why_it_matters": "Lay rescuers are often reluctant to give rescue breaths; this randomized crossover trial shows the pocket mask improves ventilation quality and willingness in pediatric simulation.",
+    "design": "Randomized crossover trial with 102 adult laypersons performing two-rescuer 15:2 CPR on a pediatric manikin.",
+    "key_findings": "89.2% achieved mean tidal volume ≥200 mL with pocket mask vs 77.5% with face shield (aOR 4.36). Pocket mask reduced insufficient breaths (6.5% vs 15.2%) and increased adequate breaths (65.2% vs 57.6%). Willingness to ventilate a stranger was higher with pocket mask (73.5% vs 51.0%).",
+    "bottom_line": "Pocket masks may be preferable for layperson pediatric rescue breathing, though real-world behavior remains untested."
+   },
+   "methods_note": "Randomized crossover simulation study."
+  },
+  {
+   "pmid": "43127385",
+   "title": "Updated evidence on efficacy and safety of ondansetron compared with placebo for acute gastroenteritis-associated vomiting in children: a systematic review and meta-analysis of randomized controlled trials.",
+   "journal": "BMC Pediatr",
+   "journal_full": "BMC pediatrics",
+   "pub_types": [
+    "Journal Article",
+    "Systematic Review",
+    "Meta-Analysis"
+   ],
+   "mesh": [
+    "Humans",
+    "Ondansetron",
+    "Gastroenteritis",
+    "Vomiting",
+    "Randomized Controlled Trials as Topic",
+    "Antiemetics",
+    "Child",
+    "Acute Disease",
+    "Treatment Outcome",
+    "Fluid Therapy"
+   ],
+   "keywords": [
+    "Acute gastroenteritis",
+    "Children",
+    "Meta-analysis",
+    "Ondansetron",
+    "Oral rehydration therapy",
+    "Vomiting"
+   ],
+   "language": "eng",
+   "authors": [
+    {
+     "name": "Althunayyan BS",
+     "affiliation": "Department of Medicine, College of Medicine, Qassim University, Buraydah, Saudi Arabia."
+    },
+    {
+     "name": "Alhoushani RA",
+     "affiliation": "Department of Medicine, College of Medicine, Qassim University, Buraydah, Saudi Arabia."
+    },
+    {
+     "name": "Alhesayani LM",
+     "affiliation": "Department of Medicine, College of Medicine, Qassim University, Buraydah, Saudi Arabia."
+    },
+    {
+     "name": "Alsallal SA",
+     "affiliation": "Department of Medicine, College of Medicine, Qassim University, Buraydah, Saudi Arabia."
+    },
+    {
+     "name": "Aldakhil LN",
+     "affiliation": "Department of Medicine, College of Medicine, Qassim University, Buraydah, Saudi Arabia."
+    },
+    {
+     "name": "Alharbi SJ",
+     "affiliation": "Department of Medicine, College of Medicine, Qassim University, Buraydah, Saudi Arabia."
+    },
+    {
+     "name": "Alharbi MM",
+     "affiliation": "Department of Medicine, College of Medicine, Qassim University, Buraydah, Saudi Arabia."
+    },
+    {
+     "name": "Aldaher YJ",
+     "affiliation": "Department of Medicine, College of Medicine, Qassim University, Buraydah, Saudi Arabia."
+    },
+    {
+     "name": "Aljumah YS",
+     "affiliation": "Department of Medicine, College of Medicine, Qassim University, Buraydah, Saudi Arabia."
+    },
+    {
+     "name": "Alharbi WA",
+     "affiliation": "Department of Medicine, College of Medicine, Qassim University, Buraydah, Saudi Arabia."
+    },
+    {
+     "name": "Yusuf SA",
+     "affiliation": "Hawassa University, Hawassa, Ethiopia. salihabdellayusuf@gmail.com."
+    },
+    {
+     "name": "Alrashidi SH",
+     "affiliation": "Division of Pediatrics, Ad Diriyah Hospital, Third Health Cluster, Riyadh, Saudi Arabia."
+    }
+   ],
+   "doi": "10.1186/s12887-026-07694-6",
+   "pmcid": "PMC13832239",
+   "entry_date": "2026-12-02",
+   "had_abstract": true,
+   "include": true,
+   "ed_link": "children presenting to the ED with acute gastroenteritis and vomiting",
+   "exclude_reason": "",
+   "topics": [
+    "infection_fever"
+   ],
+   "design": "sr_ma",
+   "multicenter": true,
+   "pocus": false,
+   "ai": false,
+   "clinical": {
+    "impact": 2,
+    "evidence": 3,
+    "relevance": 2,
+    "novelty": 0,
+    "rationale": "Updated meta-analysis confirms ondansetron's benefits for AGE vomiting, supporting current ED practice.",
+    "total": 7
+   },
+   "research": {
+    "method_novelty": 1,
+    "question_novelty": 1,
+    "rigor": 2,
+    "generativity": 1,
+    "rationale": "Standard SR/MA with rigorous bias assessment and meta-regression; calls for further trials.",
+    "total": 5
+   },
+   "one_line": "Ondansetron reduces vomiting, ORT failure, and IV fluid use in children with AGE, but benefit attenuates after 24h.",
+   "summary": {
+    "why_it_matters": "Ondansetron is a key ED intervention for AGE vomiting; this updated meta-analysis confirms its benefits and highlights limitations in evidence certainty.",
+    "design": "Systematic review and meta-analysis of 16 RCTs (3,415 children) comparing ondansetron to placebo for AGE-associated vomiting.",
+    "key_findings": "Ondansetron reduced ongoing vomiting (RR 0.48), ORT failure (RR 0.39), and IV fluid use (RR 0.57), and increased oral intake. No significant differences in hospitalization or adverse events. Benefit attenuated after 24 hours; funnel-plot asymmetry suggests possible publication bias.",
+    "bottom_line": "Ondansetron remains effective for acute vomiting in pediatric AGE, but clinicians should be aware of modest evidence certainty and the need for further trials comparing single vs multidose regimens."
+   },
+   "methods_note": null
+  },
+  {
+   "pmid": "43133784",
+   "title": "Clinician and Parent Agreement With Pediatric Respiratory Assessment Measure Severity Classification in Children Receiving Bronchodilators in the Emergency Department.",
+   "journal": "Acad Emerg Med",
+   "journal_full": "Academic emergency medicine : official journal of the Society for Academic Emergency Medicine",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "keywords": [],
+   "language": "eng",
+   "authors": [
+    {
+     "name": "Gray C",
+     "affiliation": "Emergency Department, Flinders Medical Centre, Bedford Park, South Australia, Australia."
+    },
+    {
+     "name": "Armit L",
+     "affiliation": "Emergency Department, Flinders Medical Centre, Bedford Park, South Australia, Australia."
+    },
+    {
+     "name": "Babl FE",
+     "affiliation": "Paediatric Research in Emergency Departments International Collaborative (PREDICT), Melbourne, Victoria, Australia."
+    },
+    {
+     "name": "Dalziel SR",
+     "affiliation": "Paediatric Research in Emergency Departments International Collaborative (PREDICT), Melbourne, Victoria, Australia."
+    },
+    {
+     "name": "Borland M",
+     "affiliation": "Paediatric Research in Emergency Departments International Collaborative (PREDICT), Melbourne, Victoria, Australia."
+    },
+    {
+     "name": "O'Brien S",
+     "affiliation": "Paediatric Research in Emergency Departments International Collaborative (PREDICT), Melbourne, Victoria, Australia."
+    },
+    {
+     "name": "Tham D",
+     "affiliation": "Paediatric Research in Emergency Departments International Collaborative (PREDICT), Melbourne, Victoria, Australia."
+    },
+    {
+     "name": "Asghari-Jafarabadi M",
+     "affiliation": "Biostatistics Unit, School of Public Health and Preventive Medicine, Faculty of Medicine, Nursing and Health Sciences, Monash University, Clayton, Victoria, Australia."
+    },
+    {
+     "name": "Craig S",
+     "affiliation": "Paediatric Research in Emergency Departments International Collaborative (PREDICT), Melbourne, Victoria, Australia."
+    },
+    {
+     "name": "Paediatric Research in Emergency Departments International Collaborative (PREDICT)",
+     "affiliation": ""
+    }
+   ],
+   "doi": "10.1111/acem.70445",
+   "pmcid": "",
+   "entry_date": "2026-12-04",
+   "had_abstract": true,
+   "include": true,
+   "ed_link": "children presenting to the ED with asthma exacerbation receiving bronchodilators",
+   "exclude_reason": "",
+   "topics": [
+    "respiratory"
+   ],
+   "design": "prospective_cohort",
+   "multicenter": true,
+   "pocus": false,
+   "ai": false,
+   "clinical": {
+    "impact": 2,
+    "evidence": 2,
+    "relevance": 2,
+    "novelty": 0,
+    "rationale": "Fair agreement between clinician and PRAM, slight for parents, suggesting they capture different dimensions of severity.",
+    "total": 6
+   },
+   "research": {
+    "method_novelty": 1,
+    "question_novelty": 2,
+    "rigor": 2,
+    "generativity": 1,
+    "rationale": "Multicenter prospective data with sensitivity analyses; question of agreement between severity assessments is relatively novel.",
+    "total": 6
+   },
+   "one_line": "Clinician and parent severity ratings agree only fairly or slightly with PRAM in children with acute asthma in the ED.",
+   "summary": {
+    "why_it_matters": "Asthma severity scoring tools like PRAM guide ED treatment and research, but their alignment with clinician and parent judgments was unclear. This study quantifies agreement, showing that these perspectives are not interchangeable, which matters for clinical decisions and research interpretations.",
+    "design": "Planned secondary analysis of a multicenter prospective observational study in four Australian EDs, enrolling children aged 2 to <18 years receiving bronchodilators.",
+    "key_findings": "Among 634 children with complete data, PRAM classified 50.9% as mild, 44.8% moderate, and 4.3% severe. Agreement with PRAM was fair for clinicians (κ=0.336) and slight for parents (κ=0.164). Parents rated 19.1% as severe, far exceeding clinician (3.2%) or PRAM (4.3%). Moderate and severe clinician ratings, and higher respiratory rate, independently predicted increasing PRAM severity (aOR 2.52, 7.80, and 1.04 per breath/min, respectively).",
+    "bottom_line": "Clinician and parent assessments capture overlapping but distinct aspects of respiratory severity compared with PRAM; they should not be used interchangeably in clinical or research settings."
+   },
+   "methods_note": "Secondary analysis of prospective observational cohort data from 4 Australian EDs with weighted kappa and ordinal regression."
+  },
+  {
+   "pmid": "43131736",
+   "title": "Identifying vital sign thresholds in pediatric emergency triage: derivation and evaluation in a large multicenter registry.",
+   "journal": "Am J Emerg Med",
+   "journal_full": "The American journal of emergency medicine",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "keywords": [
+    "PECARN",
+    "Pediatric advanced life support",
+    "Pediatric emergency medicine",
+    "Predictive modeling",
+    "Triage",
+    "Vital signs"
+   ],
+   "language": "eng",
+   "authors": [
+    {
+     "name": "Kottapalli A",
+     "affiliation": "Northwestern University Feinberg School of Medicine, Chicago, IL, USA. Electronic address: aarthi.kottapalli@northwestern.edu."
+    },
+    {
+     "name": "Campbell L",
+     "affiliation": "Northwestern University Feinberg School of Medicine, Chicago, IL, USA."
+    },
+    {
+     "name": "Ebbs D",
+     "affiliation": "Department of Pediatrics, Yale University School of Medicine, New Haven, CT, USA."
+    },
+    {
+     "name": "Ramgopal S",
+     "affiliation": "Division of Emergency Medicine, Ann & Robert H. Lurie Children's Hospital of Chicago, Department of Pediatrics, Northwestern University Feinberg School of Medicine, USA."
+    }
+   ],
+   "doi": "10.1016/j.ajem.2026.11.039",
+   "pmcid": "",
+   "entry_date": "2026-12-03",
+   "had_abstract": true,
+   "include": true,
+   "ed_link": "children presenting to the ED for triage with abnormal vital signs",
+   "exclude_reason": "",
+   "topics": [
+    "ed_operations_quality"
+   ],
+   "design": "retrospective_cohort",
+   "multicenter": true,
+   "pocus": false,
+   "ai": false,
+   "clinical": {
+    "impact": 2,
+    "evidence": 1,
+    "relevance": 2,
+    "novelty": 1,
+    "rationale": "Retrospective derivation of triage thresholds in a large registry supports but does not yet change ED triage practice.",
+    "total": 6
+   },
+   "research": {
+    "method_novelty": 2,
+    "question_novelty": 2,
+    "rigor": 1,
+    "generativity": 1,
+    "rationale": "Large multicenter registry with held-out test set applies standard ROC methods to outcome-anchored vital sign thresholds.",
+    "total": 6
+   },
+   "one_line": "Outcome-anchored vital sign cutpoints for pediatric ED triage were more sensitive but less specific than PALS for admission and mortality.",
+   "summary": {
+    "why_it_matters": "Current pediatric triage vital sign cutoffs come mostly from healthy children and may miss those truly at risk. This study used a large emergency registry to derive thresholds tied to actual outcomes, which could improve early recognition of seriously ill children.",
+    "design": "Multicenter retrospective study of over 5 million pediatric emergency encounters from the PECARN Registry (2012–2021). Data were split into training and test sets; vital sign cutoffs were derived using ROC curves and compared with PALS criteria.",
+    "key_findings": "New cutoffs were more sensitive but less specific than PALS for all outcomes. For mortality, sensitivity was 83.3–87.2% versus 53.4–62.9% with PALS, while specificity was 26.0–26.7% versus 57.8–77.3%. Negative likelihood ratios for mortality were better for respiratory rate and systolic blood pressure.",
+    "bottom_line": "Outcome-anchored vital sign thresholds identify more at-risk children than PALS, though with more false alarms. They may be most useful within multivariable decision support rather than as standalone rules."
+   },
+   "methods_note": "Multicenter retrospective cohort (PECARN Registry) with outcome-stratified train/test split and ROC-derived cutpoints."
+  },
+  {
+   "pmid": "43131735",
+   "title": "Prediction model for neurological outcome in pediatric out-of-hospital cardiac arrest before ICU admission.",
+   "journal": "Am J Emerg Med",
+   "journal_full": "The American journal of emergency medicine",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "keywords": [
+    "Child",
+    "Intensive care units",
+    "Machine learning",
+    "Out-of-hospital cardiac arrest",
+    "Prediction model",
+    "Return of spontaneous circulation"
+   ],
+   "language": "eng",
+   "authors": [
+    {
+     "name": "Yasuda M",
+     "affiliation": "Division of Pediatric Emergency Medicine, Aichi Children's Health and Medical Center, 426-7, Morioka-cho, Obu city, Aichi 474-8710, Japan. Electronic address: masato_yasuda@sk00106.achmc.pref.aichi.jp."
+    },
+    {
+     "name": "Kawano R",
+     "affiliation": "Department of Data Management and Biostatistics, National Center for Geriatrics and Gerontology, 7-430 Morioka, Obu, Aichi 474-8511, Japan."
+    },
+    {
+     "name": "Kashiura M",
+     "affiliation": "Department of Emergency and Critical Care Medicine, Saitama Medical Center, Jichi Medical University, 1-847, Amanuma-cho, Omiya-ku, Saitama City, Saitama 330-8503, Japan."
+    },
+    {
+     "name": "Kishihara Y",
+     "affiliation": "Department of Emergency and Critical Care Medicine, Saitama Medical Center, Jichi Medical University, 1-847, Amanuma-cho, Omiya-ku, Saitama City, Saitama 330-8503, Japan."
+    },
+    {
+     "name": "Yasuda H",
+     "affiliation": "Department of Emergency and Critical Care Medicine, Saitama Medical Center, Jichi Medical University, 1-847, Amanuma-cho, Omiya-ku, Saitama City, Saitama 330-8503, Japan."
+    },
+    {
+     "name": "Amagasa S",
+     "affiliation": "Department of Emergency and Transport Medicine, National Center for Child Health and Development, 2-10-1, Okura, Setagaya-ku, Tokyo 157-8535, Japan."
+    }
+   ],
+   "doi": "10.1016/j.ajem.2026.11.035",
+   "pmcid": "",
+   "entry_date": "2026-12-03",
+   "had_abstract": true,
+   "include": true,
+   "ed_link": "children with out-of-hospital cardiac arrest evaluated in the ED after return of spontaneous circulation",
+   "exclude_reason": "",
+   "topics": [
+    "resuscitation_critical"
+   ],
+   "design": "retrospective_cohort",
+   "multicenter": true,
+   "pocus": false,
+   "ai": false,
+   "clinical": {
+    "impact": 2,
+    "evidence": 1,
+    "relevance": 2,
+    "novelty": 1,
+    "rationale": "Prediction model for post-arrest outcome is promising but needs external validation before bedside use.",
+    "total": 6
+   },
+   "research": {
+    "method_novelty": 2,
+    "question_novelty": 2,
+    "rigor": 1,
+    "generativity": 1,
+    "rationale": "Standard prediction modeling with bootstrap and geographic cross-validation in a national OHCA registry.",
+    "total": 6
+   },
+   "one_line": "A four-variable model using initial post-ROSC data accurately predicted good neurological outcome after pediatric OHCA, outperforming rCAST.",
+   "summary": {
+    "why_it_matters": "Predicting neurological recovery after pediatric cardiac arrest before ICU admission is challenging but crucial for guiding care and family discussions. This study offers a simple, accurate tool using only four readily available variables.",
+    "design": "Retrospective cohort study using a national Japanese OHCA registry (2014–2022), including 344 children under 18 who achieved return of spontaneous circulation, excluding trauma and ECMO cases. Model development used multivariable logistic regression with internal validation via bootstrap and geographic cross-validation.",
+    "key_findings": "The final model included initial shockable rhythm, prehospital ROSC, GCS motor score, and serum pH. It achieved an optimism-corrected AUC of 0.944 with good calibration, and performed consistently across regions (AUC 0.892–0.966). It significantly outperformed the rCAST score (IDI 0.118, p=0.0009).",
+    "bottom_line": "A four-variable model accurately predicts good 1-month neurological outcomes in pediatric OHCA before ICU admission, but external validation is needed before clinical use."
+   },
+   "methods_note": "National OHCA registry (2014–2022) + retrospective cohort with bootstrap and cross-validation"
+  },
+  {
+   "pmid": "43121491",
+   "title": "Predicting 1-year recurrence after conservative treatment of pediatric acute appendicitis using ultrasound features: a retrospective cohort study.",
+   "journal": "Front Pediatr",
+   "journal_full": "Frontiers in pediatrics",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "keywords": [
+    "appendicitis",
+    "children",
+    "conservative treatment",
+    "fecalith",
+    "non-operative management",
+    "prediction model",
+    "recurrence",
+    "ultrasound"
+   ],
+   "language": "eng",
+   "authors": [
+    {
+     "name": "Guo JJ",
+     "affiliation": "Department of General Surgery, Shenzhen Children's Hospital, Shenzhen, Guangdong, China."
+    },
+    {
+     "name": "Wang B",
+     "affiliation": "Department of General Surgery, Shenzhen Children's Hospital, Shenzhen, Guangdong, China."
+    },
+    {
+     "name": "Liu YD",
+     "affiliation": "Surgical Division of Epilepsy Center, Shenzhen Children's Hospital, Shenzhen, Guangdong, China."
+    }
+   ],
+   "doi": "10.3389/fped.2026.2003771",
+   "pmcid": "PMC13820116",
+   "entry_date": "2026-12-02",
+   "had_abstract": true,
+   "include": true,
+   "ed_link": "children presenting to the ED with acute appendicitis considered for non-operative management",
+   "topics": [
+    "surgical_abdomen_gu",
+    "imaging"
+   ],
+   "design": "retrospective_cohort",
+   "multicenter": false,
+   "pocus": false,
+   "ai": false,
+   "clinical": {
+    "impact": 2,
+    "evidence": 1,
+    "relevance": 2,
+    "novelty": 1,
+    "rationale": "Ultrasound-based model can support shared decision-making about non-operative appendicitis management.",
+    "total": 6
+   },
+   "research": {
+    "method_novelty": 2,
+    "question_novelty": 2,
+    "rigor": 1,
+    "generativity": 1,
+    "rationale": "Outcome-dependent sampling with LASSO, bootstrap, and temporal validation applied to a novel prediction question, limited by single-center data.",
+    "total": 6
+   },
+   "one_line": "Fecalith and intraluminal fluid/debris on ultrasound predict 1-year recurrence after non-operative treatment of pediatric appendicitis, helping identify low-risk children.",
+   "summary": null,
+   "methods_note": null
+  },
+  {
+   "pmid": "43111169",
+   "title": "Diagnostic accuracy of artificial intelligence-assisted radiographic detection of pediatric elbow fractures: A systematic review and meta-analysis.",
+   "journal": "Injury",
+   "journal_full": "Injury",
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ],
+   "mesh": [],
+   "keywords": [
+    "Artificial intelligence",
+    "Deep learning",
+    "Large language models",
+    "Pediatric elbow fractures",
+    "Radiography"
+   ],
+   "language": "eng",
+   "authors": [
+    {
+     "name": "Yu H",
+     "affiliation": "Bishan Hospital of Chongqing medical university, Bishan Hospital of Chongqing, Chongqing, China."
+    },
+    {
+     "name": "Qu Z",
+     "affiliation": "Bishan Hospital of Chongqing medical university, Bishan Hospital of Chongqing, Chongqing, China."
+    },
+    {
+     "name": "Peng L",
+     "affiliation": "Bishan Hospital of Chongqing medical university, Bishan Hospital of Chongqing, Chongqing, China. Electronic address: 140733@hospital.cqmu.edu.cn."
+    }
+   ],
+   "doi": "10.1016/j.injury.2026.113941",
+   "pmcid": "",
+   "entry_date": "2026-11-30",
+   "had_abstract": true,
+   "include": true,
+   "ed_link": "children presenting to the ED with suspected elbow fractures undergoing radiographic evaluation",
+   "topics": [
+    "trauma_injury"
+   ],
+   "design": "sr_ma",
+   "multicenter": false,
+   "pocus": false,
+   "ai": true,
+   "clinical": {
+    "impact": 2,
+    "evidence": 2,
+    "relevance": 2,
+    "novelty": 0,
+    "rationale": "Meta-analysis shows AI-assisted radiograph interpretation has high sensitivity and specificity for pediatric elbow fractures, supporting its use as an aid for emergency physicians.",
+    "total": 6
+   },
+   "research": {
+    "method_novelty": 1,
+    "question_novelty": 2,
+    "rigor": 2,
+    "generativity": 1,
+    "rationale": "Standard systematic review and meta-analysis of diagnostic accuracy studies, but specifically addresses pediatric elbow fractures, a gap in the literature.",
+    "total": 6
+   },
+   "one_line": "AI-assisted interpretation of pediatric elbow radiographs has high diagnostic accuracy (sensitivity 0.88, specificity 0.85) and may aid emergency physicians.",
+   "summary": {
+    "why_it_matters": "Pediatric elbow fractures are often missed or misdiagnosed, and AI tools could help emergency clinicians improve accuracy. This meta-analysis quantifies how well deep learning models perform on X-ray interpretation.",
+    "design": "Systematic review and meta-analysis following PRISMA-DTA, searching PubMed, Web of Science, and Cochrane Library up to September 2026. Twelve studies were included, with 10 contributing 3,670 test-set units to quantitative synthesis. Risk of bias was assessed with QUADAS-2, and publication bias with Deeks' funnel plot.",
+    "key_findings": "Pooled sensitivity was 0.88 (95% CI 0.82–0.93), specificity 0.85 (95% CI 0.78–0.90), and diagnostic odds ratio 43.3 (95% CI 25.2–74.6). The area under the SROC curve was 0.930. Two studies had high risk of bias in patient selection. No significant publication bias was found (p=0.315). Large language models showed variable and generally inferior performance compared to deep learning models.",
+    "bottom_line": "Deep learning models demonstrate high diagnostic accuracy for pediatric elbow fractures and could serve as a useful aid for emergency physicians or junior clinicians interpreting images."
+   },
+   "methods_note": "Systematic review and meta-analysis of diagnostic accuracy studies (PubMed, Web of Science, Cochrane) with SROC and subgroup analyses."
+  },
+  {
+   "pmid": "43121553",
+   "title": "Aorto-esophageal fistula after button battery ingestion in children: an early or a delayed complication?",
+   "journal": "Front Pediatr",
+   "journal_full": "Frontiers in pediatrics",
+   "pub_types": [
+    "Journal Article",
+    "Systematic Review"
+   ],
+   "mesh": [],
+   "keywords": [
+    "aorto-esophageal fistula",
+    "button batteries ingestion",
+    "button battery",
+    "button battery retrieval",
+    "children",
+    "foreign bodies ingestion"
+   ],
+   "language": "eng",
+   "authors": [
+    {
+     "name": "Di Mitri M",
+     "affiliation": "Pediatric Surgery Department, Meyer Children's Hospital IRCCS, Florence, Italy."
+    },
+    {
+     "name": "Maria Cantagalli M",
+     "affiliation": "Pediatric Surgery Department, Meyer Children's Hospital IRCCS, Florence, Italy."
+    },
+    {
+     "name": "Di Carmine A",
+     "affiliation": "Alma Mater Studiorum, Università Degli Studi di Bologna, Bologna, Italy."
+    },
+    {
+     "name": "Lo Piccolo R",
+     "affiliation": "Pediatric Surgery Department, Meyer Children's Hospital IRCCS, Florence, Italy."
+    },
+    {
+     "name": "Renzo S",
+     "affiliation": "Gastroenterology and Nutrition Unit, Meyer Children's Hospital IRCCS, Florence, Italy."
+    },
+    {
+     "name": "Domini M",
+     "affiliation": "Alma Mater Studiorum, Università Degli Studi di Bologna, Bologna, Italy."
+    },
+    {
+     "name": "Lionetti P",
+     "affiliation": "Gastroenterology and Nutrition Unit, Meyer Children's Hospital IRCCS, Florence, Italy."
+    },
+    {
+     "name": "Ciardini E",
+     "affiliation": "Pediatric Surgery Department, Meyer Children's Hospital IRCCS, Florence, Italy."
+    },
+    {
+     "name": "Coletta R",
+     "affiliation": "Pediatric Surgery Department, Meyer Children's Hospital IRCCS, Florence, Italy."
+    }
+   ],
+   "doi": "10.3389/fped.2026.1885346",
+   "pmcid": "PMC13820496",
+   "entry_date": "2026-12-02",
+   "had_abstract": true,
+   "include": true,
+   "ed_link": "children presenting to the ED after button battery ingestion and the delayed risk of aorto-esophageal fistula",
+   "topics": [
+    "toxicology"
+   ],
+   "design": "sr_ma",
+   "multicenter": false,
+   "pocus": false,
+   "ai": false,
+   "clinical": {
+    "impact": 2,
+    "evidence": 1,
+    "relevance": 2,
+    "novelty": 1,
+    "rationale": "Small case-based systematic review that supports prolonged vigilance after battery removal but does not change immediate ED management.",
+    "total": 6
+   },
+   "research": {
+    "method_novelty": 1,
+    "question_novelty": 2,
+    "rigor": 1,
+    "generativity": 1,
+    "rationale": "Standard PRISMA review of a previously uncharacterized temporal question, limited by case-report-level evidence.",
+    "total": 5
+   },
+   "one_line": "Aorto-esophageal fistula after button battery ingestion usually appears a median of 18 days after removal, so vigilance must continue after discharge.",
+   "summary": null,
+   "methods_note": null
+  },
+  {
+   "pmid": "43121546",
+   "title": "Efficacy and safety of a propafenone-centered stepwise cardioversion regimen for first-onset pediatric paroxysmal supraventricular tachycardia: an age-stratified clinical effectiveness study.",
+   "journal": "Front Pediatr",
+   "journal_full": "Frontiers in pediatrics",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "keywords": [
+    "age-stratified therapy",
+    "children",
+    "paroxysmal supraventricular tachycardia",
+    "propafenone",
+    "refractory supraventricular tachycardia"
+   ],
+   "language": "eng",
+   "authors": [
+    {
+     "name": "Zhang M",
+     "affiliation": "Department of Critical Care Medicine Center, Wuhan Children's Hospital (Wuhan Maternal and Child Healthcare Hospital), Tongji Medical College, Huazhong University of Science and Technology, Wuhan, Hubei, China."
+    },
+    {
+     "name": "Jiang H",
+     "affiliation": "Department of Critical Care Medicine Center, Wuhan Children's Hospital (Wuhan Maternal and Child Healthcare Hospital), Tongji Medical College, Huazhong University of Science and Technology, Wuhan, Hubei, China."
+    },
+    {
+     "name": "Wang H",
+     "affiliation": "Department of Pediatrics, Tianmen First People's Hospital, Tianmen, Hubei, China."
+    },
+    {
+     "name": "Cheng X",
+     "affiliation": "Department of Critical Care Medicine Center, Wuhan Children's Hospital (Wuhan Maternal and Child Healthcare Hospital), Tongji Medical College, Huazhong University of Science and Technology, Wuhan, Hubei, China."
+    }
+   ],
+   "doi": "10.3389/fped.2026.1976367",
+   "pmcid": "PMC13820170",
+   "entry_date": "2026-12-02",
+   "had_abstract": true,
+   "include": true,
+   "ed_link": "children presenting to the ED with acute paroxysmal supraventricular tachycardia",
+   "topics": [
+    "cardiology"
+   ],
+   "design": "retrospective_cohort",
+   "multicenter": false,
+   "pocus": false,
+   "ai": false,
+   "clinical": {
+    "impact": 2,
+    "evidence": 1,
+    "relevance": 2,
+    "novelty": 1,
+    "rationale": "Single-center evidence supporting propafenone-based cardioversion in older children but not in neonates.",
+    "total": 6
+   },
+   "research": {
+    "method_novelty": 1,
+    "question_novelty": 2,
+    "rigor": 1,
+    "generativity": 1,
+    "rationale": "Standard retrospective analysis of a question with limited neonatal data, including moderate predictive modeling.",
+    "total": 5
+   },
+   "one_line": "A propafenone-based stepwise regimen converted 100% of children with first-onset PSVT to sinus rhythm within 24 hours, but neonates responded poorly.",
+   "summary": null,
+   "methods_note": null
+  },
+  {
+   "pmid": "43110889",
+   "title": "Associated factors with inflicted burns in children in a pediatric hospital at Colombia.",
+   "journal": "Burns",
+   "journal_full": "Burns : journal of the International Society for Burn Injuries",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "keywords": [
+    "Burn epidemiology",
+    "Child maltreatment",
+    "Colombia",
+    "Inflicted burn",
+    "Pediatric injury",
+    "Risk factor"
+   ],
+   "language": "eng",
+   "authors": [
+    {
+     "name": "Barrios-Acosta ME",
+     "affiliation": "Universidad Nacional de Colombia, Colombia. Electronic address: mebarriosa@unal.edu.co."
+    },
+    {
+     "name": "Rojas-Muriel JA",
+     "affiliation": "Universidad Nacional de Colombia, Colombia. Electronic address: jarojasm@unal.edu.co."
+    },
+    {
+     "name": "Montilla MDP",
+     "affiliation": "Universidad Nacional de Colombia, Colombia. Electronic address: mpmontillav@unal.edu.co."
+    },
+    {
+     "name": "Valencia-Valencia D",
+     "affiliation": "Universidad Nacional de Colombia, Physical Rehabilitation specialist HOMI Fundación Hospital de la Misericordia, Colombia. Electronic address: dvalenciava@unal.edu.co."
+    },
+    {
+     "name": "Gómez-Díaz JR",
+     "affiliation": "Burned unit. HOMI Fundación Hospital de la Misericordia, Colombia. Electronic address: rafagomezciruplastica@homifundacion.org.co."
+    },
+    {
+     "name": "Chacón-Paspur IY",
+     "affiliation": "Burned unit. HOMI Fundación, Colombia. Electronic address: illischaconp@homifundacion.org.co."
+    }
+   ],
+   "doi": "10.1016/j.burns.2026.108257",
+   "pmcid": "",
+   "entry_date": "2026-11-30",
+   "had_abstract": true,
+   "include": true,
+   "ed_link": "children under 6 years presenting to the ED or hospital with burns being assessed for inflicted injury",
+   "exclude_reason": "",
+   "topics": [
+    "trauma_injury",
+    "child_protection"
+   ],
+   "design": "prospective_cohort",
+   "multicenter": false,
+   "pocus": false,
+   "ai": false,
+   "clinical": {
+    "impact": 2,
+    "evidence": 1,
+    "relevance": 2,
+    "novelty": 1,
+    "rationale": "Standardized multidisciplinary assessment markedly increased detection of inflicted burns and identified three practical risk factors for ED and hospital screening.",
+    "total": 6
+   },
+   "research": {
+    "method_novelty": 1,
+    "question_novelty": 2,
+    "rigor": 1,
+    "generativity": 1,
+    "rationale": "Prospective single-center assessment of a known question in a new LMIC setting; standard methods with adequate but not strong rigor.",
+    "total": 5
+   },
+   "one_line": "A standardized multidisciplinary assessment increased detection of inflicted burns from 0% to 19.1% in hospitalized Colombian children under 6 years.",
+   "summary": null,
+   "methods_note": null
+  },
+  {
+   "pmid": "43110888",
+   "title": "Beyond accidents: Identifying child maltreatment in paediatric burn patients over a five-year period in a German paediatric burn centre.",
+   "journal": "Burns",
+   "journal_full": "Burns : journal of the International Society for Burn Injuries",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "keywords": [
+    "Child Maltreatment",
+    "Child Physical Abuse",
+    "Immersion",
+    "Neglect",
+    "Non-Accidental Injury",
+    "Paediatric burns",
+    "Retrospective",
+    "Risk Factors",
+    "Scalds",
+    "Thermal Injury"
+   ],
+   "language": "eng",
+   "authors": [
+    {
+     "name": "Lohmann J",
+     "affiliation": "Department of Paediatric Surgery and Paediatric Urology, Children's Hospital of Cologne, Cologne, Germany. Electronic address: lohmannj@kliniken-koeln.de."
+    },
+    {
+     "name": "Mack-Detlefsen B",
+     "affiliation": "Department of Paediatric Surgery and Paediatric Urology, Children's Hospital of Cologne, Cologne, Germany."
+    },
+    {
+     "name": "Banaschak S",
+     "affiliation": "Institute of Legal Medicine, University Hospital Cologne, Cologne, Germany."
+    },
+    {
+     "name": "Weliwitage J",
+     "affiliation": "Institute of Medical Statistics and Computational Biology, Faculty of Medicine, University Hospital Cologne, University of Cologne, Cologne, Germany."
+    },
+    {
+     "name": "Pohle R",
+     "affiliation": "Department of Paediatric Surgery and Paediatric Urology, Children's Hospital of Cologne, Cologne, Germany."
+    },
+    {
+     "name": "Boemers T",
+     "affiliation": "Department of Paediatric Surgery and Paediatric Urology, Children's Hospital of Cologne, Cologne, Germany."
+    },
+    {
+     "name": "Klein T",
+     "affiliation": "Department of Paediatric Surgery and Paediatric Urology, Children's Hospital of Cologne, Cologne, Germany."
+    }
+   ],
+   "doi": "10.1016/j.burns.2026.108274",
+   "pmcid": "",
+   "entry_date": "2026-11-30",
+   "had_abstract": true,
+   "include": true,
+   "ed_link": "children presenting to the ED or burn centre with thermal injuries being screened for maltreatment",
+   "exclude_reason": "",
+   "topics": [
+    "trauma_injury",
+    "child_protection"
+   ],
+   "design": "retrospective_cohort",
+   "multicenter": false,
+   "pocus": false,
+   "ai": false,
+   "clinical": {
+    "impact": 2,
+    "evidence": 1,
+    "relevance": 2,
+    "novelty": 1,
+    "rationale": "Large single-center review shows maltreatment is often missed at presentation and identifies injury patterns that should prompt suspicion in ED assessment.",
+    "total": 6
+   },
+   "research": {
+    "method_novelty": 1,
+    "question_novelty": 2,
+    "rigor": 1,
+    "generativity": 1,
+    "rationale": "Retrospective registry review with multidisciplinary case classification; confirms and extends prior work in a German cohort.",
+    "total": 5
+   },
+   "one_line": "In 862 pediatric burn admissions, 10.8% were suspected or confirmed maltreatment, and only 27% were recognized at initial presentation.",
+   "summary": null,
+   "methods_note": null
+  },
+  {
+   "pmid": "43109674",
+   "title": "Adolescent Sexually Transmitted Infection Treatment After Universal and Targeted Emergency Department Screening: A Multicenter Analysis.",
+   "journal": "J Adolesc Health",
+   "journal_full": "The Journal of adolescent health : official publication of the Society for Adolescent Medicine",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "keywords": [
+    "Adolescent health care",
+    "Chlamydia",
+    "Emergency department",
+    "Empiric treatment",
+    "Gonorrhea",
+    "Sexually transmitted infections"
+   ],
+   "language": "eng",
+   "authors": [
+    {
+     "name": "Pickett ML",
+     "affiliation": "Division of Pediatric Emergency Medicine, Department of Pediatrics, Medical College of Wisconsin, Milwaukee, Wisconsin. Electronic address: mpickett@mcw.edu."
+    },
+    {
+     "name": "Palmer C",
+     "affiliation": "University of Utah School of Medicine, Salt Lake City, Utah; University of Utah Data Coordinating Center, Salt Lake City, Utah."
+    },
+    {
+     "name": "Casper TC",
+     "affiliation": "University of Utah School of Medicine, Salt Lake City, Utah."
+    },
+    {
+     "name": "Augustine EM",
+     "affiliation": "Division of Emergency Medicine, Northwestern University Feinberg School of Medicine, Chicago, Illinois."
+    },
+    {
+     "name": "Cruz AT",
+     "affiliation": "Division of Pediatric Emergency Medicine, Department of Pediatrics, Baylor College of Medicine, Houston, Texas."
+    },
+    {
+     "name": "Elsholz C",
+     "affiliation": "University of Utah School of Medicine, Salt Lake City, Utah."
+    },
+    {
+     "name": "Mollen CJ",
+     "affiliation": "Division of Emergency Medicine, Department of Pediatrics, Children's Hospital of Philadelphia, Perelman School of Medicine at the University of Pennsylvania, Philadelphia, Pennsylvania."
+    },
+    {
+     "name": "Schmidt SK",
+     "affiliation": "Division of Emergency Medicine, Department of Pediatrics, University of Colorado School of Medicine, Aurora, Colorado."
+    },
+    {
+     "name": "Stukus KS",
+     "affiliation": "Division of Emergency Medicine, Nationwide Children's Hospital, Ohio State University College of Medicine, Columbus, Ohio."
+    },
+    {
+     "name": "Goyal MK",
+     "affiliation": "Department of Pediatrics and Emergency Medicine, Children's National Hospital, George Washington University, Washington, D.C."
+    },
+    {
+     "name": "Reed JL",
+     "affiliation": "Division of Emergency Medicine, Cincinnati Children's Hospital Medical Center, University of Cincinnati College of Medicine, Cincinnati, Ohio; Department of Pediatrics and Emergency Medicine, Children's National Hospital, George Washington University, Washington, D.C."
+    }
+   ],
+   "doi": "10.1016/j.jadohealth.2026.10.015",
+   "pmcid": "PMC13823108",
+   "entry_date": "2026-11-30",
+   "had_abstract": true,
+   "include": true,
+   "ed_link": "adolescents presenting to the ED with positive chlamydia or gonorrhea tests under universal versus targeted screening strategies",
+   "exclude_reason": "",
+   "topics": [
+    "infection_fever",
+    "ed_operations_quality"
+   ],
+   "design": "other",
+   "multicenter": true,
+   "pocus": false,
+   "ai": false,
+   "clinical": {
+    "impact": 2,
+    "evidence": 2,
+    "relevance": 2,
+    "novelty": 0,
+    "rationale": "Shows that screening strategy does not affect STI treatment appropriateness, but highlights substantial gonorrhea undertreatment in the ED.",
+    "total": 6
+   },
+   "research": {
+    "method_novelty": 1,
+    "question_novelty": 2,
+    "rigor": 1,
+    "generativity": 1,
+    "rationale": "Secondary analysis of a multicenter trial comparing treatment outcomes by screening strategy, with clear implications for rapid diagnostics.",
+    "total": 5
+   },
+   "one_line": "Among adolescents with positive ED STI tests, treatment appropriateness did not differ by universal vs targeted screening, but gonorrhea undertreatment was substantial.",
+   "summary": null,
+   "methods_note": null
+  },
+  {
+   "pmid": "43125984",
+   "title": "Demographic differences in the documentation of home rescue medication availability among children hospitalized for refractory convulsive status epilepticus.",
+   "journal": "Epilepsy Behav",
+   "journal_full": "Epilepsy & behavior : E&B",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "keywords": [
+    "Diazepam",
+    "Intranasal",
+    "Midazolam",
+    "Rectal",
+    "Status epilepticus"
+   ],
+   "language": "eng",
+   "authors": [
+    {
+     "name": "Bichell L",
+     "affiliation": "Department of Pediatrics, University of Virginia, Charlottesville, VA, USA."
+    },
+    {
+     "name": "Aldridge C",
+     "affiliation": "Department of Neurology, University of Virginia, Charlottesville, VA, USA."
+    },
+    {
+     "name": "Anderson A",
+     "affiliation": "Division of Neurology and Developmental Neuroscience, Department of Pediatrics, Texas Children's Hospital, Baylor College of Medicine, Houston, TX, USA."
+    },
+    {
+     "name": "Appavu B",
+     "affiliation": "HonorHealth Neurology, Bob Bove Neuroscience Institute, John Sufeldt School of Medicine and Medical Engineering. Scottsdale, AZ, USA."
+    },
+    {
+     "name": "Arya R",
+     "affiliation": "Comprehensive Epilepsy Center, Division of Neurology, Cincinnati Children's Hospital Medical Center, Departments of Pediatrics, Neurology, and Computer Science, University of Cincinnati, Cincinnati, OH, USA."
+    },
+    {
+     "name": "Benedetti GM",
+     "affiliation": "Department of Pediatrics, Division of Pediatric Neurology, University of Michigan, C.S. Mott Children's Hospital, Ann Arbor, MI, USA."
+    },
+    {
+     "name": "Brenton JN",
+     "affiliation": "Departments of Neurology and Pediatrics, University of Virginia, Charlottesville, VA, USA."
+    },
+    {
+     "name": "Chapman K",
+     "affiliation": "Division of Pediatric Neurology, Phoenix Children's Hospital, The University of Arizona College of Medicine, Phoenix, AZ, USA."
+    },
+    {
+     "name": "Eschbach K",
+     "affiliation": "Section of Child Neurology, Department of Pediatrics, University of Colorado Anschutz Medical Campus, Aurora, CO, USA."
+    },
+    {
+     "name": "Farias-Moeller R",
+     "affiliation": "Division of Pediatric Neurology, Department of Neurology, Medical College of Wisconsin, Children's Wisconsin, USA."
+    },
+    {
+     "name": "Fine AL",
+     "affiliation": "Division of Child and Adolescent Neurology, Department of Neurology, Mayo Clinic, Rochester, MN, USA."
+    },
+    {
+     "name": "Gaillard WD",
+     "affiliation": "Center for Neuroscience and Behavioral Health, Children's National Hospital, George Washington University, Washington D.C, USA."
+    },
+    {
+     "name": "Gettings JV",
+     "affiliation": "Division of Epilepsy and Division of Neurocritical Care, Department of Neurology, Boston Children's Hospital, Harvard Medical School, Boston, MA, USA."
+    },
+    {
+     "name": "Glauser TA",
+     "affiliation": "Comprehensive Epilepsy Center, Division of Neurology, Cincinnati Children's Hospital Medical Center, Departments of Pediatrics. University of Cincinnati College of Medicine, Cincinnati, OH, USA."
+    },
+    {
+     "name": "Kahoud R",
+     "affiliation": "Division of Pediatric Critical Care Medicine, Department of Pediatrics and Neurology, Mayo Clinic, Rochester, MN, USA."
+    },
+    {
+     "name": "Lai YC",
+     "affiliation": "Division of Pediatric Critical Care Medicine, Department of Pediatrics, Baylor College of Medicine, Houston, TX, USA."
+    },
+    {
+     "name": "Mikati M",
+     "affiliation": "Division of Pediatric Neurology and Developmental Medicine, Department of Pediatrics, Department of Neurobiology, Duke University, Durham, NC, USA."
+    },
+    {
+     "name": "Ostendorf A",
+     "affiliation": "Neurology Division, Department of Pediatrics, Nationwide Children's Hospital and The Ohio State University, Columbus, OH, USA."
+    },
+    {
+     "name": "Peariso K",
+     "affiliation": "Division of General Neurology and Division of Neurocritical Care, Department of Neurology and Physical Medicine and Rehabilitation, University of Cincinnati College of Medicine, Cincinnati, OH, USA."
+    },
+    {
+     "name": "Press C",
+     "affiliation": "Pediatric Neurology, Children's Hospital of Philadelphia, University of Pennsylvania, Philadelphia, PA, USA."
+    },
+    {
+     "name": "Riviello JJ",
+     "affiliation": "Division of Neurology and Developmental Neuroscience, Department of Pediatrics, Baylor College of Medicine/Texas Children's Hospital, Houston, TX, USA."
+    },
+    {
+     "name": "Sands TT",
+     "affiliation": "Division of Child Neurology, Departments of Neurology and Pediatrics, Columbia University Vagelos College of Physicians & Surgeons and New York-Presbyterian Morgan Stanley Children's Hospital, New York, NY, USA."
+    },
+    {
+     "name": "Shellhaas RA",
+     "affiliation": "Division of Pediatric Neurology, Washington University School of Medicine, St. Louis, MO, USA."
+    },
+    {
+     "name": "Smith G",
+     "affiliation": "Division of Pediatric Neurology, Department of Pediatrics, C.S. Mott Children's Hospital, University of Michigan, Ann Arbor, MI, USA."
+    },
+    {
+     "name": "Tchapyjnikov D",
+     "affiliation": "Health Children's Medical Center, Kallispell, MT, USA."
+    },
+    {
+     "name": "Loddenkemper T",
+     "affiliation": "Division of Epilepsy, Department of Neurology, Boston Children's Hospital, Harvard Medical School, Boston, MA, USA."
+    },
+    {
+     "name": "Goodkin HP",
+     "affiliation": "Departments of Neurology and Pediatrics, University of Virginia, Charlottesville, VA, USA. Electronic address: Hpg9v@virginia.edu."
+    },
+    {
+     "name": "Morgan LA",
+     "affiliation": "Division of Child Neurology, Department of Neurology, Seattle Children's Hospital, University of Washington, Seattle, WA, USA."
+    },
+    {
+     "name": "pediatric Status Epilepticus Research Group",
+     "affiliation": ""
+    }
+   ],
+   "doi": "10.1016/j.yebeh.2026.111391",
+   "pmcid": "",
+   "entry_date": "2026-12-02",
+   "had_abstract": true,
+   "include": true,
+   "ed_link": "children at high risk for status epilepticus who may present to the ED and need out-of-hospital rescue medication planning",
+   "exclude_reason": "",
+   "topics": [
+    "neurology",
+    "equity_access"
+   ],
+   "design": "retrospective_cohort",
+   "multicenter": true,
+   "pocus": false,
+   "ai": false,
+   "clinical": {
+    "impact": 1,
+    "evidence": 2,
+    "relevance": 2,
+    "novelty": 0,
+    "rationale": "Identifies disparities in home rescue medication access that could inform ED discharge prescribing and quality improvement.",
+    "total": 5
+   },
+   "research": {
+    "method_novelty": 1,
+    "question_novelty": 2,
+    "rigor": 2,
+    "generativity": 1,
+    "rationale": "Multicenter registry with multivariable modeling and sensitivity analyses; standard retrospective design but fills a gap in equitable out-of-hospital seizure care.",
+    "total": 6
+   },
+   "one_line": "In a multicenter registry, 33% of children hospitalized for refractory convulsive status epilepticus had no documented home rescue medication; disparities by age, sex, disability, and race/ethnicity were identified.",
+   "summary": null,
+   "methods_note": null
+  },
+  {
+   "pmid": "43116657",
+   "title": "Development and Internal Validation of Population-Specific Exponential Models for Paediatric Weight Estimation.",
+   "journal": "J Paediatr Child Health",
+   "journal_full": "Journal of paediatrics and child health",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "keywords": [
+    "body habitus",
+    "body height",
+    "low and middle income countries (LMICs)",
+    "paediatric emergency medicine",
+    "weights and measures"
+   ],
+   "language": "eng",
+   "authors": [
+    {
+     "name": "Puspaningtyas NW",
+     "affiliation": "Paediatric Emergency and Intensive Therapy Division, Department of Child Health, Faculty of Medicine Universitas Indonesia, Cipto Mangunkusumo Hospital, Jakarta, Indonesia."
+    },
+    {
+     "name": "Hidayat SFA",
+     "affiliation": "Paediatric Emergency and Intensive Therapy Division, Department of Child Health, Faculty of Medicine Universitas Indonesia, Cipto Mangunkusumo Hospital, Jakarta, Indonesia."
+    },
+    {
+     "name": "Tartila",
+     "affiliation": "Paediatric Emergency and Intensive Therapy Division, Department of Child Health, Faculty of Medicine Universitas Indonesia, Cipto Mangunkusumo Hospital, Jakarta, Indonesia."
+    },
+    {
+     "name": "Prawira Y",
+     "affiliation": "Paediatric Emergency and Intensive Therapy Division, Department of Child Health, Faculty of Medicine Universitas Indonesia, Cipto Mangunkusumo Hospital, Jakarta, Indonesia."
+    },
+    {
+     "name": "Yuniar I",
+     "affiliation": "Paediatric Emergency and Intensive Therapy Division, Department of Child Health, Faculty of Medicine Universitas Indonesia, Cipto Mangunkusumo Hospital, Jakarta, Indonesia."
+    },
+    {
+     "name": "Nathania I",
+     "affiliation": "Department of Child Health, Faculty of Medicine Universitas Indonesia, Cipto Mangunkusumo Hospital, Jakarta, Indonesia."
+    },
+    {
+     "name": "Kamil SM",
+     "affiliation": "Department of Child Health, Faculty of Medicine Universitas Indonesia, Cipto Mangunkusumo Hospital, Jakarta, Indonesia."
+    },
+    {
+     "name": "Dewi R",
+     "affiliation": "Paediatric Emergency and Intensive Therapy Division, Department of Child Health, Faculty of Medicine Universitas Indonesia, Cipto Mangunkusumo Hospital, Jakarta, Indonesia."
+    }
+   ],
+   "doi": "10.1111/jpc.70666",
+   "pmcid": "",
+   "entry_date": "2026-12-01",
+   "had_abstract": true,
+   "include": true,
+   "ed_link": "children presenting to the ED requiring weight estimation for drug dosing or resuscitation when direct weighing is not feasible",
+   "topics": [
+    "resuscitation_critical"
+   ],
+   "design": "modeling",
+   "multicenter": true,
+   "pocus": false,
+   "ai": false,
+   "clinical": {
+    "impact": 2,
+    "evidence": 1,
+    "relevance": 2,
+    "novelty": 0,
+    "rationale": "Provides population-specific weight estimation formulas that may improve accuracy in Indonesian children, but requires external validation before changing practice.",
+    "total": 5
+   },
+   "research": {
+    "method_novelty": 2,
+    "question_novelty": 2,
+    "rigor": 1,
+    "generativity": 1,
+    "rationale": "Secondary analysis of prospective multicentre data with internal validation; exponential models outperform linear, but external validation is needed.",
+    "total": 6
+   },
+   "one_line": "Exponential height-habitus models improved weight estimation for Indonesian children compared with APLS and Traub-Johnson formulas.",
+   "summary": null,
+   "methods_note": null
+  },
+  {
+   "pmid": "43138437",
+   "title": "Built environment characteristics and circumstances associated with severe bicycle injuries in children.",
+   "journal": "Traffic Inj Prev",
+   "journal_full": "Traffic injury prevention",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "keywords": [
+    "Bicycle injuries",
+    "built environment",
+    "child injury",
+    "injury severity"
+   ],
+   "language": "eng",
+   "authors": [
+    {
+     "name": "Aucoin J",
+     "affiliation": "Department of Community Health Sciences, Cumming School of Medicine, University of Calgary, Calgary, Alberta, Canada."
+    },
+    {
+     "name": "Nettel-Aguirre A",
+     "affiliation": "Department of Paediatrics, Cumming School of Medicine, University of Calgary, Calgary, Alberta, Canada."
+    },
+    {
+     "name": "HubkaRao T",
+     "affiliation": "Department of Community Health Sciences, Cumming School of Medicine, University of Calgary, Calgary, Alberta, Canada."
+    },
+    {
+     "name": "Howard A",
+     "affiliation": "Departments of Surgery and Health Policy, Management, and Evaluation, University of Toronto, Toronto, Ontario, Canada."
+    },
+    {
+     "name": "McCormack GR",
+     "affiliation": "Department of Community Health Sciences, Cumming School of Medicine, University of Calgary, Calgary, Alberta, Canada."
+    },
+    {
+     "name": "Winters M",
+     "affiliation": "Faculty of Health Sciences, Simon Fraser University, Burnaby, British Columbia, Canada."
+    },
+    {
+     "name": "Hagel BE",
+     "affiliation": "Department of Community Health Sciences, Cumming School of Medicine, University of Calgary, Calgary, Alberta, Canada."
+    }
+   ],
+   "doi": "10.1080/15389588.2026.2760520",
+   "pmcid": "",
+   "entry_date": "2026-12-04",
+   "had_abstract": true,
+   "include": true,
+   "ed_link": "children presenting to pediatric EDs with bicycle injuries",
+   "exclude_reason": "",
+   "topics": [
+    "trauma_injury"
+   ],
+   "design": "case_control",
+   "multicenter": true,
+   "pocus": false,
+   "ai": false,
+   "clinical": {
+    "impact": 1,
+    "evidence": 2,
+    "relevance": 2,
+    "novelty": 0,
+    "rationale": "Identifies risk factors for severe bicycle injury, informing prevention but not direct ED management.",
+    "total": 5
+   },
+   "research": {
+    "method_novelty": 1,
+    "question_novelty": 2,
+    "rigor": 1,
+    "generativity": 1,
+    "rationale": "Multicenter case-crossover with site audits; standard design, but question on built environment and child injury severity is relatively novel.",
+    "total": 5
+   },
+   "one_line": "Motor vehicle involvement and on-road intersections are associated with severe bicycle injuries in children presenting to EDs.",
+   "summary": null,
+   "methods_note": null
+  },
+  {
+   "pmid": "43137750",
+   "title": "Should Salter-Harris fractures in infants and toddlers be considered markers of physical abuse? A 17-year retrospective study.",
+   "journal": "Pediatr Radiol",
+   "journal_full": "Pediatric radiology",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "keywords": [
+    "Child abuse",
+    "Pediatric radiology",
+    "Physeal injury",
+    "Physical abuse",
+    "Salter–Harris fracture",
+    "Skeletal survey"
+   ],
+   "language": "eng",
+   "authors": [
+    {
+     "name": "Martin-Champetier A",
+     "affiliation": "Pediatric and prenatal radiology department, Hôpital de la Timone, Assistance Publique des Hôpitaux de Marseille, 264 rue Saint Pierre, Marseille, 13005, France. antoine.martin-champetier@ap-hm.fr."
+    },
+    {
+     "name": "Cherrak C",
+     "affiliation": "Pediatric and prenatal radiology department, Hôpital de la Timone, Assistance Publique des Hôpitaux de Marseille, 264 rue Saint Pierre, Marseille, 13005, France."
+    },
+    {
+     "name": "Gazagne C",
+     "affiliation": "Pediatric and prenatal radiology department, Hôpital de la Timone, Assistance Publique des Hôpitaux de Marseille, 264 rue Saint Pierre, Marseille, 13005, France."
+    },
+    {
+     "name": "Yous B",
+     "affiliation": "Pediatric and prenatal radiology department, Hôpital de la Timone, Assistance Publique des Hôpitaux de Marseille, 264 rue Saint Pierre, Marseille, 13005, France."
+    },
+    {
+     "name": "Leandri L",
+     "affiliation": "Pediatric and prenatal radiology department, Hôpital de la Timone, Assistance Publique des Hôpitaux de Marseille, 264 rue Saint Pierre, Marseille, 13005, France."
+    },
+    {
+     "name": "Hafa B",
+     "affiliation": "Pediatric and prenatal radiology department, Hôpital de la Timone, Assistance Publique des Hôpitaux de Marseille, 264 rue Saint Pierre, Marseille, 13005, France."
+    },
+    {
+     "name": "Balestie E",
+     "affiliation": "Pediatric and prenatal radiology department, Hôpital de la Timone, Assistance Publique des Hôpitaux de Marseille, 264 rue Saint Pierre, Marseille, 13005, France."
+    },
+    {
+     "name": "Bosdure E",
+     "affiliation": "Department of Pediatric Medicine, Hôpital de la Timone, Assistance Publique des Hôpitaux de Marseille, 264 rue Saint Pierre, Marseille, 13005, France."
+    },
+    {
+     "name": "Bresson V",
+     "affiliation": "Department of Pediatric Medicine, Hôpital de la Timone, Assistance Publique des Hôpitaux de Marseille, 264 rue Saint Pierre, Marseille, 13005, France."
+    },
+    {
+     "name": "Dabadie A",
+     "affiliation": "Pediatric and prenatal radiology department, Hôpital de la Timone, Assistance Publique des Hôpitaux de Marseille, 264 rue Saint Pierre, Marseille, 13005, France."
+    },
+    {
+     "name": "Petit P",
+     "affiliation": "Pediatric and prenatal radiology department, Hôpital de la Timone, Assistance Publique des Hôpitaux de Marseille, 264 rue Saint Pierre, Marseille, 13005, France."
+    }
+   ],
+   "doi": "10.1007/s00247-026-06856-z",
+   "pmcid": "",
+   "entry_date": "2026-12-04",
+   "had_abstract": true,
+   "include": true,
+   "ed_link": "infants and toddlers presenting to the ED with Salter-Harris fractures or undergoing skeletal surveys for suspected abuse",
+   "topics": [
+    "child_protection",
+    "trauma_injury"
+   ],
+   "design": "retrospective_cohort",
+   "multicenter": true,
+   "pocus": false,
+   "ai": false,
+   "clinical": {
+    "impact": 2,
+    "evidence": 1,
+    "relevance": 1,
+    "novelty": 1,
+    "rationale": "Retrospective review suggests Salter-Harris fractures are not independently associated with confirmed abuse, informing but not changing evaluation decisions.",
+    "total": 5
+   },
+   "research": {
+    "method_novelty": 1,
+    "question_novelty": 2,
+    "rigor": 1,
+    "generativity": 1,
+    "rationale": "Addresses a poorly documented question with a 17-year two-center cohort; standard methods but fills an evidence gap.",
+    "total": 5
+   },
+   "one_line": "In children under 2, Salter-Harris fractures were not associated with confirmed abuse, though long bone fractures were more common in suspected cases.",
+   "summary": null,
+   "methods_note": null
+  },
+  {
+   "pmid": "43135769",
+   "title": "Delayed Epinephrine and Biphasic Reactions in Children with Anaphylaxis: A 10-Year Retrospective Cohort Study at a Thai Tertiary-Care Hospital.",
+   "journal": "J Asthma Allergy",
+   "journal_full": "Journal of asthma and allergy",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "keywords": [
+    "Thailand",
+    "anaphylaxis",
+    "biphasic reaction",
+    "epinephrine",
+    "pediatric",
+    "risk factors"
+   ],
+   "language": "eng",
+   "authors": [
+    {
+     "name": "Paibool N",
+     "affiliation": "Department of Pediatrics, Faculty of Medicine, Srinagarind Hospital, Khon Kaen University, Khon Kaen, Thailand."
+    },
+    {
+     "name": "Mairiang D",
+     "affiliation": "Department of Pediatrics, Faculty of Medicine, Srinagarind Hospital, Khon Kaen University, Khon Kaen, Thailand."
+    },
+    {
+     "name": "Uppala R",
+     "affiliation": "Department of Pediatrics, Faculty of Medicine, Srinagarind Hospital, Khon Kaen University, Khon Kaen, Thailand."
+    },
+    {
+     "name": "Niamsanit S",
+     "affiliation": "Department of Pediatrics, Faculty of Medicine, Srinagarind Hospital, Khon Kaen University, Khon Kaen, Thailand."
+    },
+    {
+     "name": "Sitthikarnkha P",
+     "affiliation": "Department of Pediatrics, Faculty of Medicine, Srinagarind Hospital, Khon Kaen University, Khon Kaen, Thailand."
+    },
+    {
+     "name": "Kotruchin P",
+     "affiliation": "Department of Emergency Medicine, Faculty of Medicine, Srinagarind Hospital, Khon Kaen University, Khon Kaen, Thailand."
+    },
+    {
+     "name": "Suebsarakam P",
+     "affiliation": "Department of Pediatrics, Faculty of Medicine, Srinagarind Hospital, Khon Kaen University, Khon Kaen, Thailand."
+    }
+   ],
+   "doi": "10.2147/JAA.S655975",
+   "pmcid": "PMC13832455",
+   "entry_date": "2026-12-04",
+   "had_abstract": true,
+   "include": true,
+   "ed_link": "children presenting to the ED with anaphylaxis",
+   "exclude_reason": "",
+   "topics": [
+    "other"
+   ],
+   "design": "retrospective_cohort",
+   "multicenter": false,
+   "pocus": false,
+   "ai": false,
+   "clinical": {
+    "impact": 2,
+    "evidence": 1,
+    "relevance": 2,
+    "novelty": 0,
+    "rationale": "Retrospective single-center study provides hypothesis-generating evidence on epinephrine timing and biphasic reactions, supporting but not changing current ED observation and discharge decisions.",
+    "total": 5
+   },
+   "research": {
+    "method_novelty": 1,
+    "question_novelty": 2,
+    "rigor": 1,
+    "generativity": 1,
+    "rationale": "Standard retrospective design with penalized regression applied to a known question in a new Asian pediatric population; suggests prospective validation and individualized autoinjector decisions.",
+    "total": 5
+   },
+   "one_line": "In Thai children with anaphylaxis, longer onset-to-epinephrine delay was associated with biphasic reactions, while severe reactions were linked to other triggers and underlying disease.",
+   "summary": null,
+   "methods_note": null
+  },
+  {
+   "pmid": "43135527",
+   "title": "Radiographically occult tramatic wrist injuries in children: MRI findings and clinical impact.",
+   "journal": "Eur J Radiol Open",
+   "journal_full": "European journal of radiology open",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "keywords": [
+    "MRI",
+    "Occult fracture",
+    "Pediatric",
+    "Wrist trauma"
+   ],
+   "language": "eng",
+   "authors": [
+    {
+     "name": "Serfaty T",
+     "affiliation": "Department of Radiology, University hospital of Strasbourg, Avenue Moliere, Strasbourg F-67098, France."
+    },
+    {
+     "name": "Walch A",
+     "affiliation": "Department of Pediatric Surgery, University hospital of Strasbourg, Avenue Moliere, Strasbourg F-67098, France."
+    },
+    {
+     "name": "Bierry G",
+     "affiliation": "Department of Radiology, University hospital of Strasbourg, Avenue Moliere, Strasbourg F-67098, France."
+    },
+    {
+     "name": "Willaume T",
+     "affiliation": "Department of Radiology, University hospital of Strasbourg, Avenue Moliere, Strasbourg F-67098, France."
+    }
+   ],
+   "doi": "10.1016/j.ejro.2026.100829",
+   "pmcid": "PMC13831306",
+   "entry_date": "2026-12-04",
+   "had_abstract": true,
+   "include": true,
+   "ed_link": "children presenting to the ED with wrist trauma and normal or equivocal radiographs but persistent suspicion of injury",
+   "exclude_reason": "",
+   "topics": [
+    "trauma_injury",
+    "imaging"
+   ],
+   "design": "retrospective_cohort",
+   "multicenter": false,
+   "pocus": false,
+   "ai": false,
+   "clinical": {
+    "impact": 2,
+    "evidence": 1,
+    "relevance": 2,
+    "novelty": 0,
+    "rationale": "Retrospective single-center study showing MRI detects occult wrist injuries and changes management, but does not provide definitive practice-changing evidence.",
+    "total": 5
+   },
+   "research": {
+    "method_novelty": 1,
+    "question_novelty": 2,
+    "rigor": 1,
+    "generativity": 1,
+    "rationale": "Standard retrospective design but addresses a clinically relevant question about occult wrist injuries in children, with potential for further prospective validation.",
+    "total": 5
+   },
+   "one_line": "In children with wrist trauma and normal/equivocal radiographs, MRI detects many occult injuries and changes management in over half of cases.",
+   "summary": null,
+   "methods_note": null
+  },
+  {
+   "pmid": "43134437",
+   "title": "Diagnostic performance of the pediatric appendicitis score and Alvarado score combined with inflammatory markers for differentiating complicated from uncomplicated appendicitis among surgically treated preschool children: a retrospective cohort study.",
+   "journal": "Front Pediatr",
+   "journal_full": "Frontiers in pediatrics",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "keywords": [
+    "Alvarado score (AS)",
+    "complicated appendicitis",
+    "diagnostic performance",
+    "pediatric appendicitis score (PAS)",
+    "preschool children"
+   ],
+   "language": "eng",
+   "authors": [
+    {
+     "name": "Ding Z",
+     "affiliation": "Department of Pediatric Surgery, Affiliated Changzhou Children's Hospital of Nantong University, Changzhou, Jiangsu, China."
+    },
+    {
+     "name": "Sun H",
+     "affiliation": "Department of Pediatric Surgery, Affiliated Changzhou Children's Hospital of Nantong University, Changzhou, Jiangsu, China."
+    },
+    {
+     "name": "Zhuang W",
+     "affiliation": "Department of Pediatric Surgery, Affiliated Changzhou Children's Hospital of Nantong University, Changzhou, Jiangsu, China."
+    },
+    {
+     "name": "Hong Y",
+     "affiliation": "Department of Pediatric Surgery, Affiliated Changzhou Children's Hospital of Nantong University, Changzhou, Jiangsu, China."
+    },
+    {
+     "name": "Shi X",
+     "affiliation": "Health Records Department, Affiliated Changzhou Children's Hospital of Nantong University, Changzhou, Jiangsu, China."
+    }
+   ],
+   "doi": "10.3389/fped.2026.2004714",
+   "pmcid": "PMC13830070",
+   "entry_date": "2026-12-04",
+   "had_abstract": true,
+   "include": true,
+   "ed_link": "preschool children presenting to the ED with suspected appendicitis",
+   "exclude_reason": "",
+   "topics": [
+    "surgical_abdomen_gu"
+   ],
+   "design": "retrospective_cohort",
+   "multicenter": false,
+   "pocus": false,
+   "ai": false,
+   "clinical": {
+    "impact": 2,
+    "evidence": 1,
+    "relevance": 2,
+    "novelty": 0,
+    "rationale": "Retrospective single-center study supporting use of PAS/Alvarado plus inflammatory markers for severity stratification in preschool appendicitis.",
+    "total": 5
+   },
+   "research": {
+    "method_novelty": 1,
+    "question_novelty": 2,
+    "rigor": 1,
+    "generativity": 1,
+    "rationale": "Standard retrospective diagnostic accuracy study in a less-studied age group, suggesting external validation.",
+    "total": 5
+   },
+   "one_line": "In preschool children with appendicitis, adding CRP and NLR to PAS or Alvarado scores improved discrimination of complicated from uncomplicated disease.",
+   "summary": null,
+   "methods_note": null
+  },
+  {
+   "pmid": "43130005",
+   "title": "Factors Associated With Hospitalization Longer Than 120 Hours in Children With PCR-Confirmed RSV Bronchiolitis.",
+   "journal": "Pediatr Int",
+   "journal_full": "Pediatrics international : official journal of the Japan Pediatric Society",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "keywords": [
+    "bronchiolitis",
+    "high‐flow nasal cannula",
+    "hypoxemia",
+    "length of stay",
+    "respiratory syncytial virus"
+   ],
+   "language": "eng",
+   "authors": [
+    {
+     "name": "Bedir F",
+     "affiliation": "Department of Pediatrics, Bahçelievler Medipol Hospital, İstanbul Medipol University, İstanbul, Türkiye."
+    }
+   ],
+   "doi": "10.1111/ped.70636",
+   "pmcid": "",
+   "entry_date": "2026-12-03",
+   "had_abstract": true,
+   "include": true,
+   "ed_link": "children presenting to the ED with RSV bronchiolitis, where admission findings predict prolonged hospitalization",
+   "exclude_reason": "",
+   "topics": [
+    "respiratory"
+   ],
+   "design": "retrospective_cohort",
+   "multicenter": false,
+   "pocus": false,
+   "ai": false,
+   "clinical": {
+    "impact": 2,
+    "evidence": 1,
+    "relevance": 2,
+    "novelty": 0,
+    "rationale": "Identifies admission findings and early oxygen/HFNC as markers of prolonged stay, potentially guiding disposition.",
+    "total": 5
+   },
+   "research": {
+    "method_novelty": 1,
+    "question_novelty": 2,
+    "rigor": 1,
+    "generativity": 1,
+    "rationale": "Retrospective cohort with sensitivity analyses, but single center.",
+    "total": 5
+   },
+   "one_line": "Hypoxemia, tachypnea, and comorbidity at admission predict prolonged hospitalization in RSV bronchiolitis.",
+   "summary": null,
+   "methods_note": null
+  },
+  {
+   "pmid": "43129857",
+   "title": "Reducing 30-Day Unplanned Postoperative Emergency Department Visits in Pediatric Orthopaedics.",
+   "journal": "JB JS Open Access",
+   "journal_full": "JB & JS open access",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "keywords": [],
+   "language": "eng",
+   "authors": [
+    {
+     "name": "Geagea E",
+     "affiliation": "Department of Pediatric Orthopedic and Sports Medicine, Nemours Children's Hospital, Orlando, Florida."
+    },
+    {
+     "name": "Shriver CL",
+     "affiliation": "Department of Pediatric Orthopedic and Sports Medicine, Nemours Children's Hospital, Orlando, Florida."
+    },
+    {
+     "name": "Dahlin TE",
+     "affiliation": "Department of Pediatric Orthopedic and Sports Medicine, Nemours Children's Hospital, Orlando, Florida."
+    },
+    {
+     "name": "Farrell KA",
+     "affiliation": "Department of Pediatric Orthopedic and Sports Medicine, Nemours Children's Hospital, Orlando, Florida."
+    },
+    {
+     "name": "Maher KQ",
+     "affiliation": "Department of Pediatric Orthopedic and Sports Medicine, Nemours Children's Hospital, Orlando, Florida."
+    },
+    {
+     "name": "Lovejoy JF",
+     "affiliation": "Department of Pediatric Orthopedic and Sports Medicine, Nemours Children's Hospital, Orlando, Florida."
+    },
+    {
+     "name": "Doshi M",
+     "affiliation": "Department of Pediatric Orthopedic and Sports Medicine, Nemours Children's Hospital, Orlando, Florida."
+    },
+    {
+     "name": "Heffelfinger M",
+     "affiliation": "Department of Pediatric Orthopedic and Sports Medicine, Nemours Children's Hospital, Orlando, Florida."
+    },
+    {
+     "name": "Malone JB",
+     "affiliation": "Department of Pediatric Orthopedic and Sports Medicine, Nemours Children's Hospital, Orlando, Florida."
+    }
+   ],
+   "doi": "10.2106/JBJS.OA.26.00215",
+   "pmcid": "PMC13829192",
+   "entry_date": "2026-12-03",
+   "had_abstract": true,
+   "include": true,
+   "ed_link": "children presenting to the ED with postoperative concerns after pediatric orthopaedic surgery",
+   "exclude_reason": "",
+   "topics": [
+    "ed_operations_quality"
+   ],
+   "design": "qi",
+   "multicenter": false,
+   "pocus": false,
+   "ai": false,
+   "clinical": {
+    "impact": 2,
+    "evidence": 1,
+    "relevance": 2,
+    "novelty": 0,
+    "rationale": "Single-center QI report showing reduced postoperative ED returns; supports local practice but not definitive.",
+    "total": 5
+   },
+   "research": {
+    "method_novelty": 1,
+    "question_novelty": 2,
+    "rigor": 1,
+    "generativity": 1,
+    "rationale": "Standard QI methodology applied to a previously understudied outcome in pediatric orthopaedics.",
+    "total": 5
+   },
+   "one_line": "A QI initiative reduced 30-day unplanned postoperative ED visits in pediatric orthopaedics from 3.98% to 1.51% over four years.",
+   "summary": null,
+   "methods_note": null
+  },
+  {
+   "pmid": "43126713",
+   "title": "Changes in pneumococcal serotype distribution among children aged 3 to 59 months with bacteremia following public funding of PCV13 in Spain.",
+   "journal": "An Pediatr (Engl Ed)",
+   "journal_full": "Anales de pediatria",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "keywords": [
+    "PCV13 vaccine",
+    "S. pneumoniae",
+    "Serotipos",
+    "Serotypes",
+    "Vacuna VNC13"
+   ],
+   "language": "eng",
+   "authors": [
+    {
+     "name": "Garrido Rodríguez M",
+     "affiliation": "Servicio de Urgencias Pediátricas, Hospital Infantil Universitario Niño Jesús, Madrid, Spain."
+    },
+    {
+     "name": "Borrull Senra AM",
+     "affiliation": "Servicio de Urgencias Pediátricas, Hospital Sant Joan de Déu Barcelona, Esplugues de Llobregat, Spain."
+    },
+    {
+     "name": "Hernández-Bou S",
+     "affiliation": "Servicio de Urgencias Pediátricas, Hospital Sant Joan de Déu Barcelona, Esplugues de Llobregat, Spain."
+    },
+    {
+     "name": "Artetxe Barroso A",
+     "affiliation": "Servicio de Urgencias Pediátricas, Hospital Universitario Cruces, Barakaldo, Spain."
+    },
+    {
+     "name": "Servitje Verdaguer B",
+     "affiliation": "Unidad de Urgencias Pediátricas, Servicio de Pediatría, Hospital Universitario Parc Taulí, Institut d'Investigació i Innovació Parc Taulí (I3PT-CERCA), Sabadell, Spain."
+    },
+    {
+     "name": "Hurtado Mingo Á",
+     "affiliation": "Servicio de Urgencias Pediátricas, Hospital Universitario Virgen del Rocío, Sevilla, Spain."
+    },
+    {
+     "name": "Alonso-Cadenas JA",
+     "affiliation": "Servicio de Urgencias Pediátricas, Hospital Infantil Universitario Niño Jesús, Madrid, Spain; Fundación para la Investigación Biomédica del Hospital Infantil Universitario Niño Jesús, Madrid, Spain. Electronic address: jalonsoc@salud.madrid.org."
+    },
+    {
+     "name": "en representación del Grupo de Trabajo de Bacteriemia del Grupo de Trabajo de Enfermedades Infecciosas de la Sociedad Española de Urgencias de Pediatría (SEUP)",
+     "affiliation": ""
+    }
+   ],
+   "doi": "10.1016/j.anpede.2026.504376",
+   "pmcid": "",
+   "entry_date": "2026-12-02",
+   "had_abstract": true,
+   "include": true,
+   "ed_link": "children managed in pediatric emergency departments for pneumococcal bacteremia",
+   "exclude_reason": "",
+   "topics": [
+    "infection_fever"
+   ],
+   "design": "retrospective_cohort",
+   "multicenter": true,
+   "pocus": false,
+   "ai": false,
+   "clinical": {
+    "impact": 2,
+    "evidence": 1,
+    "relevance": 2,
+    "novelty": 0,
+    "rationale": "Epidemiology of pneumococcal serotypes in PED bacteremia informs empiric antibiotic decisions but does not directly change practice.",
+    "total": 5
+   },
+   "research": {
+    "method_novelty": 1,
+    "question_novelty": 2,
+    "rigor": 1,
+    "generativity": 1,
+    "rationale": "Secondary analysis of a multicenter PED registry using standard methods; useful for vaccine surveillance.",
+    "total": 5
+   },
+   "one_line": "After PCV13 public funding, pneumococcal bacteremia in Spanish children shifted to nonvaccine serotypes, with fewer severe infections.",
+   "summary": null,
+   "methods_note": null
+  },
+  {
+   "pmid": "43122737",
+   "title": "Estimated Cost-Effectiveness of Statewide Implementation of a Sexual Assault Post-Exposure Prophylaxis Protocol for Emergency Medical Services.",
+   "journal": "Prehosp Emerg Care",
+   "journal_full": "Prehospital emergency care",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "keywords": [
+    "community paramedic",
+    "emergency medical services",
+    "post-exposure prophylaxis",
+    "sexual assault",
+    "sexually transmitted infections"
+   ],
+   "language": "eng",
+   "authors": [
+    {
+     "name": "Kaplan GR",
+     "affiliation": "Stokes County Emergency Medical Services, Danbury, NC 27016."
+    },
+    {
+     "name": "Donathan E",
+     "affiliation": "Public Safety and Emergency Services Institute, Pima Community College, Tucson, AZ."
+    },
+    {
+     "name": "Hubble MW",
+     "affiliation": "Emergency Medical Science Program, Wake Technical Community College, Raleigh, NC."
+    }
+   ],
+   "doi": "10.1080/10903127.2026.2752999",
+   "pmcid": "",
+   "entry_date": "2026-12-02",
+   "had_abstract": true,
+   "include": true,
+   "ed_link": "EMS administration of sexual assault post-exposure prophylaxis in Michigan",
+   "exclude_reason": "",
+   "topics": [
+    "prehospital_ems",
+    "other"
+   ],
+   "design": "modeling",
+   "multicenter": false,
+   "pocus": false,
+   "ai": false,
+   "clinical": {
+    "impact": 2,
+    "evidence": 0,
+    "relevance": 2,
+    "novelty": 1,
+    "rationale": "Cost-effectiveness model supports EMS PEP protocol decisions but does not provide clinical outcome data.",
+    "total": 5
+   },
+   "research": {
+    "method_novelty": 1,
+    "question_novelty": 2,
+    "rigor": 1,
+    "generativity": 1,
+    "rationale": "Standard cost-effectiveness modeling applied to a novel EMS sexual assault PEP protocol with sensitivity analyses.",
+    "total": 5
+   },
+   "one_line": "A statewide EMS sexual assault PEP protocol could be cost-effective, potentially avoiding 57 abortions and 1,305 STIs annually in Michigan.",
+   "summary": null,
+   "methods_note": null
+  },
+  {
+   "pmid": "43121660",
+   "title": "Early prediction of clinically important progression in children with traumatic intracranial hemorrhage treated at a high-altitude tertiary hospital: a single-center retrospective study.",
+   "journal": "Front Pediatr",
+   "journal_full": "Frontiers in pediatrics",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "keywords": [
+    "coagulopathy",
+    "high altitude",
+    "hypoxemia",
+    "pediatric traumatic brain injury",
+    "prediction model",
+    "traumatic intracranial hemorrhage"
+   ],
+   "language": "eng",
+   "authors": [
+    {
+     "name": "Wujin D",
+     "affiliation": "Department of Neurosurgery, People's Hospital of Xizang Autonomous Region, Lasa, China."
+    },
+    {
+     "name": "Zha D",
+     "affiliation": "Department of Neurosurgery, People's Hospital of Xizang Autonomous Region, Lasa, China."
+    },
+    {
+     "name": "Yixi Z",
+     "affiliation": "Department of Neurosurgery, People's Hospital of Xizang Autonomous Region, Lasa, China."
+    },
+    {
+     "name": "Weng Y",
+     "affiliation": "Department of Neurosurgery, People's Hospital of Xizang Autonomous Region, Lasa, China."
+    },
+    {
+     "name": "Cao X",
+     "affiliation": "Department of Neurosurgery, People's Hospital of Xizang Autonomous Region, Lasa, China."
+    },
+    {
+     "name": "Danzeng C",
+     "affiliation": "Department of Neurosurgery, People's Hospital of Xizang Autonomous Region, Lasa, China."
+    },
+    {
+     "name": "Ren Z",
+     "affiliation": "Department of Neurosurgery, People's Hospital of Xizang Autonomous Region, Lasa, China."
+    }
+   ],
+   "doi": "10.3389/fped.2026.1930484",
+   "pmcid": "PMC13820480",
+   "entry_date": "2026-12-02",
+   "had_abstract": true,
+   "include": true,
+   "ed_link": "children presenting to the ED with traumatic intracranial hemorrhage",
+   "topics": [
+    "trauma_injury"
+   ],
+   "design": "retrospective_cohort",
+   "multicenter": false,
+   "pocus": false,
+   "ai": false,
+   "clinical": {
+    "impact": 2,
+    "evidence": 1,
+    "relevance": 2,
+    "novelty": 0,
+    "rationale": "Internally validated prediction model may support ED risk stratification for children with traumatic intracranial hemorrhage, but requires external validation before use.",
+    "total": 5
+   },
+   "research": {
+    "method_novelty": 1,
+    "question_novelty": 2,
+    "rigor": 1,
+    "generativity": 1,
+    "rationale": "Standard prediction modeling with LASSO and bootstrap in a single-center high-altitude pediatric cohort; external validation is the clear next step.",
+    "total": 5
+   },
+   "one_line": "A model using clinical, imaging, oxygenation, and coagulation factors predicted progression in children with traumatic intracranial hemorrhage, but needs external validation.",
+   "summary": null,
+   "methods_note": null
+  },
+  {
+   "pmid": "43114326",
+   "title": "Utility of ultrasonography in distinguishing pediatric small bowel and ileocolic intussusceptions: a clinicoradiological study.",
+   "journal": "BMC Pediatr",
+   "journal_full": "BMC pediatrics",
+   "pub_types": [
+    "Journal Article",
+    "Comparative Study"
+   ],
+   "mesh": [
+    "Humans",
+    "Intussusception",
+    "Ileal Diseases",
+    "Diagnosis, Differential",
+    "Female",
+    "Male",
+    "Infant",
+    "Child, Preschool",
+    "ROC Curve",
+    "Ultrasonography",
+    "Intestine, Small",
+    "Sensitivity and Specificity",
+    "Child",
+    "Retrospective Studies"
+   ],
+   "keywords": [
+    "Core-to-wall index",
+    "Ileocolic intussusception",
+    "Lesion diameter",
+    "Pediatric",
+    "Small bowel intussusception",
+    "Ultrasound"
+   ],
+   "language": "eng",
+   "authors": [
+    {
+     "name": "Velayati M",
+     "affiliation": "Student Research Committee, Faculty of Medicine, Mashhad University of Medical Sciences, Mashhad, Iran."
+    },
+    {
+     "name": "Doostparast A",
+     "affiliation": "Department of Radiology, School of Medicine, Mashhad University of Medical Sciences, Mashhad, Iran. armindoostparast7@gmail.com."
+    },
+    {
+     "name": "Ghandhari M",
+     "affiliation": "Student Research Committee, Faculty of Medicine, Mashhad University of Medical Sciences, Mashhad, Iran."
+    },
+    {
+     "name": "Sadeghpour S",
+     "affiliation": "Nuclear Medicine Research Center, Mashhad University of Medical Sciences, Mashhad, Iran."
+    },
+    {
+     "name": "Ahmadi A",
+     "affiliation": "Student Research Committee, Faculty of Medicine, Mashhad University of Medical Sciences, Mashhad, Iran."
+    },
+    {
+     "name": "Behforouz A",
+     "affiliation": "Department of Radiology, Faculty of Medicine, Mashhad University of Medical Sciences, Mashhad, Iran."
+    },
+    {
+     "name": "Rashed MM",
+     "affiliation": "Department of Radiology, Faculty of Medicine, Mashhad University of Medical Sciences, Mashhad, Iran. MahdaviRM@mums.ac.ir."
+    }
+   ],
+   "doi": "10.1186/s12887-026-07629-1",
+   "pmcid": "PMC13818500",
+   "entry_date": "2026-12-01",
+   "had_abstract": true,
+   "include": true,
+   "ed_link": "children presenting to the ED with suspected intussusception",
+   "topics": [
+    "surgical_abdomen_gu",
+    "imaging"
+   ],
+   "design": "diagnostic_accuracy",
+   "multicenter": false,
+   "pocus": false,
+   "ai": false,
+   "clinical": {
+    "impact": 2,
+    "evidence": 1,
+    "relevance": 2,
+    "novelty": 0,
+    "rationale": "Supports ED decisions by providing ultrasound cutoffs to distinguish small bowel from ileocolic intussusception.",
+    "total": 5
+   },
+   "research": {
+    "method_novelty": 1,
+    "question_novelty": 2,
+    "rigor": 1,
+    "generativity": 1,
+    "rationale": "Standard diagnostic accuracy study; specific cutoffs for a common ED condition; single-center with adequate sample.",
+    "total": 5
+   },
+   "one_line": "Ultrasound features including lesion diameter, length, and core-to-wall index accurately distinguish small bowel from ileocolic intussusception in children.",
+   "summary": null,
+   "methods_note": null
+  },
+  {
+   "pmid": "43109755",
+   "title": "Recurrent Emergency Department Wheezing After a First Physician-Confirmed Episode: A 6-Year Cohort Study.",
+   "journal": "Pediatr Pulmonol",
+   "journal_full": "Pediatric pulmonology",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "mesh": [
+    "Humans",
+    "Respiratory Sounds",
+    "Female",
+    "Infant",
+    "Recurrence",
+    "Male",
+    "Emergency Service, Hospital",
+    "Child, Preschool",
+    "Longitudinal Studies",
+    "Respiratory Syncytial Virus Infections",
+    "Cohort Studies",
+    "Asthma",
+    "Proportional Hazards Models",
+    "Enterovirus Infections",
+    "Incidence",
+    "Rhinovirus",
+    "Kaplan-Meier Estimate",
+    "Bronchodilator Agents",
+    "Picornaviridae Infections",
+    "Risk Factors",
+    "Emergency Room Visits"
+   ],
+   "keywords": [],
+   "language": "eng",
+   "authors": [
+    {
+     "name": "Hesen JZ",
+     "affiliation": "Hurley Medical Center, Flint, Michigan, USA."
+    },
+    {
+     "name": "Nolan BM",
+     "affiliation": "Hurley Medical Center, Flint, Michigan, USA."
+    },
+    {
+     "name": "Hasan RA",
+     "affiliation": "Hurley Medical Center, Flint, Michigan, USA."
+    }
+   ],
+   "doi": "10.1002/ppul.71942",
+   "pmcid": "",
+   "entry_date": "2026-11-30",
+   "had_abstract": true,
+   "include": true,
+   "ed_link": "children presenting to the ED with a first wheezing episode and followed for recurrent ED-treated wheezing",
+   "exclude_reason": "",
+   "topics": [
+    "respiratory"
+   ],
+   "design": "retrospective_cohort",
+   "multicenter": false,
+   "pocus": false,
+   "ai": false,
+   "clinical": {
+    "impact": 2,
+    "evidence": 1,
+    "relevance": 2,
+    "novelty": 0,
+    "rationale": "Provides prognostic predictors for recurrent ED wheezing that could inform counseling, but does not change immediate ED management.",
+    "total": 5
+   },
+   "research": {
+    "method_novelty": 1,
+    "question_novelty": 2,
+    "rigor": 1,
+    "generativity": 1,
+    "rationale": "Standard retrospective cohort with pathogen data adds to understanding of recurrence after first ED wheezing.",
+    "total": 5
+   },
+   "one_line": "In children with a first ED wheezing episode, recurrence occurred in 23%, with preterm birth and rhinovirus/enterovirus infection predicting higher hazard.",
+   "summary": null,
+   "methods_note": null
+  },
+  {
+   "pmid": "43104133",
+   "title": "Admission blood glucose and seven-day mortality in children with severe traumatic brain injury: a multicenter retrospective cohort study.",
+   "journal": "Eur J Pediatr",
+   "journal_full": "European journal of pediatrics",
+   "pub_types": [
+    "Journal Article",
+    "Multicenter Study"
+   ],
+   "mesh": [
+    "Adolescent",
+    "Child",
+    "Child, Preschool",
+    "Female",
+    "Humans",
+    "Infant",
+    "Male",
+    "Biomarkers",
+    "Blood Glucose",
+    "Brain Injuries, Traumatic",
+    "Glasgow Coma Scale",
+    "Hospital Mortality",
+    "Hyperglycemia",
+    "Prognosis",
+    "Retrospective Studies",
+    "ROC Curve"
+   ],
+   "keywords": [
+    "Biomarkers",
+    "Blood glucose",
+    "Children",
+    "Mortality",
+    "Prognosis",
+    "Traumatic brain injury"
+   ],
+   "language": "eng",
+   "authors": [
+    {
+     "name": "Melo JRT",
+     "affiliation": "Division of Neurosurgery, Department of Surgery, Irmandade da Santa Casa de Misericórdia de São Paulo (ISCMSP) and Santa Casa de São Paulo School of Medical Sciences (FCMSCSP), 11Th Floor, Dr. Cesário Motta Júnior St., 61, São Paulo, SP, 01221-020, Brazil. jose.melo@fcmsantacasasp.edu.br."
+    },
+    {
+     "name": "Cruz RCC",
+     "affiliation": "Hospital Geral Do Estado da Bahia (HGE-BA), Salvador da Bahia, Brazil."
+    },
+    {
+     "name": "de Oliveira RS",
+     "affiliation": "Hospital das Clínicas da Faculdade de Medicina de Ribeirão Preto da Universidade de São Paulo (HCFMRP-USP), Ribeirão Preto, SP, Brazil."
+    },
+    {
+     "name": "Ballestero M",
+     "affiliation": "Hospital das Clínicas da Faculdade de Medicina de Ribeirão Preto da Universidade de São Paulo (HCFMRP-USP), Ribeirão Preto, SP, Brazil."
+    },
+    {
+     "name": "Kawano C",
+     "affiliation": "Division of Neurosurgery, Department of Surgery, Irmandade da Santa Casa de Misericórdia de São Paulo (ISCMSP) and Santa Casa de São Paulo School of Medical Sciences (FCMSCSP), 11Th Floor, Dr. Cesário Motta Júnior St., 61, São Paulo, SP, 01221-020, Brazil."
+    },
+    {
+     "name": "Fernandes MAC",
+     "affiliation": "Division of Neurosurgery, Department of Surgery, Irmandade da Santa Casa de Misericórdia de São Paulo (ISCMSP) and Santa Casa de São Paulo School of Medical Sciences (FCMSCSP), 11Th Floor, Dr. Cesário Motta Júnior St., 61, São Paulo, SP, 01221-020, Brazil."
+    },
+    {
+     "name": "Bodra SM",
+     "affiliation": "Division of Neurosurgery, Department of Surgery, Irmandade da Santa Casa de Misericórdia de São Paulo (ISCMSP) and Santa Casa de São Paulo School of Medical Sciences (FCMSCSP), 11Th Floor, Dr. Cesário Motta Júnior St., 61, São Paulo, SP, 01221-020, Brazil."
+    },
+    {
+     "name": "de Almeida Chaves CV",
+     "affiliation": "Division of Neurosurgery, Department of Surgery, Irmandade da Santa Casa de Misericórdia de São Paulo (ISCMSP) and Santa Casa de São Paulo School of Medical Sciences (FCMSCSP), 11Th Floor, Dr. Cesário Motta Júnior St., 61, São Paulo, SP, 01221-020, Brazil."
+    },
+    {
+     "name": "Montagna LM",
+     "affiliation": "Division of Neurosurgery, Department of Surgery, Irmandade da Santa Casa de Misericórdia de São Paulo (ISCMSP) and Santa Casa de São Paulo School of Medical Sciences (FCMSCSP), 11Th Floor, Dr. Cesário Motta Júnior St., 61, São Paulo, SP, 01221-020, Brazil."
+    },
+    {
+     "name": "Ribeiro EC",
+     "affiliation": "Hospital Geral Do Estado da Bahia (HGE-BA), Salvador da Bahia, Brazil."
+    },
+    {
+     "name": "Café EA",
+     "affiliation": "Hospital Geral Do Estado da Bahia (HGE-BA), Salvador da Bahia, Brazil."
+    },
+    {
+     "name": "Andrade JVMC",
+     "affiliation": "Hospital Geral Do Estado da Bahia (HGE-BA), Salvador da Bahia, Brazil."
+    },
+    {
+     "name": "da Luz JL",
+     "affiliation": "Hospital das Clínicas da Faculdade de Medicina de Ribeirão Preto da Universidade de São Paulo (HCFMRP-USP), Ribeirão Preto, SP, Brazil."
+    },
+    {
+     "name": "de Oliveira JG",
+     "affiliation": "Division of Neurosurgery, Department of Surgery, Irmandade da Santa Casa de Misericórdia de São Paulo (ISCMSP) and Santa Casa de São Paulo School of Medical Sciences (FCMSCSP), 11Th Floor, Dr. Cesário Motta Júnior St., 61, São Paulo, SP, 01221-020, Brazil."
+    },
+    {
+     "name": "Veiga JCE",
+     "affiliation": "Division of Neurosurgery, Department of Surgery, Irmandade da Santa Casa de Misericórdia de São Paulo (ISCMSP) and Santa Casa de São Paulo School of Medical Sciences (FCMSCSP), 11Th Floor, Dr. Cesário Motta Júnior St., 61, São Paulo, SP, 01221-020, Brazil."
+    }
+   ],
+   "doi": "10.1007/s00431-026-07673-0",
+   "pmcid": "PMC13815046",
+   "entry_date": "2026-11-27",
+   "had_abstract": true,
+   "include": true,
+   "ed_link": "children with severe traumatic brain injury presenting to the ED",
+   "exclude_reason": "",
+   "topics": [
+    "trauma_injury"
+   ],
+   "design": "retrospective_cohort",
+   "multicenter": true,
+   "pocus": false,
+   "ai": false,
+   "clinical": {
+    "impact": 2,
+    "evidence": 1,
+    "relevance": 2,
+    "novelty": 0,
+    "rationale": "Supports early risk stratification in severe TBI but does not change immediate management.",
+    "total": 5
+   },
+   "research": {
+    "method_novelty": 1,
+    "question_novelty": 2,
+    "rigor": 1,
+    "generativity": 1,
+    "rationale": "Standard retrospective design with ROC analysis, but addresses a gap in pediatric-specific severe TBI prognosis.",
+    "total": 5
+   },
+   "one_line": "Admission blood glucose inversely correlated with GCS and predicted 7-day mortality in children with severe TBI.",
+   "summary": null,
+   "methods_note": null
+  },
+  {
+   "pmid": "43133780",
+   "title": "Indication of Chest Radiography to Rule Out Pneumonia in Children With Wheezing in the Paediatric Emergency Department: A Prospective Study.",
+   "journal": "Clin Respir J",
+   "journal_full": "The clinical respiratory journal",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "keywords": [
+    "chest radiography",
+    "children",
+    "pneumonia",
+    "wheezing"
+   ],
+   "language": "eng",
+   "authors": [
+    {
+     "name": "Ecclesia FG",
+     "affiliation": "Paediatric Emergency Department, Hospital Infantil Universitario Niño Jesús, Madrid, Spain."
+    },
+    {
+     "name": "Martín Díaz MJ",
+     "affiliation": "Paediatric Emergency Department, Hospital Infantil Universitario Niño Jesús, Madrid, Spain."
+    },
+    {
+     "name": "Molina Cabañero JC",
+     "affiliation": "Paediatric Emergency Department, Hospital Infantil Universitario Niño Jesús, Madrid, Spain."
+    },
+    {
+     "name": "Solís Muñiz I",
+     "affiliation": "Radiology Department, Hospital Infantil Universitario Niño Jesús, Madrid, Spain."
+    },
+    {
+     "name": "Cañas Maciá TM",
+     "affiliation": "Radiology Department, Hospital Infantil Universitario Niño Jesús, Madrid, Spain."
+    }
+   ],
+   "doi": "10.1111/crj.70256",
+   "pmcid": "",
+   "entry_date": "2026-12-04",
+   "had_abstract": true,
+   "include": true,
+   "ed_link": "children presenting to the PED with wheezing and suspected pneumonia",
+   "exclude_reason": "",
+   "topics": [
+    "respiratory",
+    "imaging"
+   ],
+   "design": "prospective_cohort",
+   "multicenter": false,
+   "pocus": false,
+   "ai": false,
+   "clinical": {
+    "impact": 2,
+    "evidence": 1,
+    "relevance": 2,
+    "novelty": 0,
+    "rationale": "Fever is the only significant predictor of pneumonia in wheezing children; afebrile children are unlikely to have pneumonia on CXR.",
+    "total": 5
+   },
+   "research": {
+    "method_novelty": 1,
+    "question_novelty": 1,
+    "rigor": 1,
+    "generativity": 1,
+    "rationale": "Single-center prospective study with modest sample; standard analysis.",
+    "total": 4
+   },
+   "one_line": "In wheezing children in the PED, fever is the main predictor of pneumonia, making CXR unnecessary in afebrile patients.",
+   "summary": null,
+   "methods_note": null
+  },
+  {
+   "pmid": "43126678",
+   "title": "Point-of-Care Ultrasound for Reduction of Distal Radius Fractures: A Systematic Review and Meta-Analysis.",
+   "journal": "J Ultrasound Med",
+   "journal_full": "Journal of ultrasound in medicine : official journal of the American Institute of Ultrasound in Medicine",
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ],
+   "mesh": [],
+   "keywords": [
+    "distal forearm",
+    "fracture",
+    "radius",
+    "reduction",
+    "ultrasound"
+   ],
+   "language": "eng",
+   "authors": [
+    {
+     "name": "Waterworth C",
+     "affiliation": "Emergency Department, Gold Coast University Hospital, Southport, Queensland, Australia."
+    },
+    {
+     "name": "Pauli S",
+     "affiliation": "Emergency Department, Gold Coast University Hospital, Southport, Queensland, Australia."
+    },
+    {
+     "name": "Clark J",
+     "affiliation": "Faculty of Health Sciences and Medicine, Bond University, Gold Coast, Queensland, Australia."
+    },
+    {
+     "name": "Jones P",
+     "affiliation": "Emergency Department, Logan Hospital, Meadowbrook, Queensland, Australia."
+    },
+    {
+     "name": "Snelling PJ",
+     "affiliation": "Emergency Department, Gold Coast University Hospital, Southport, Queensland, Australia."
+    }
+   ],
+   "doi": "10.1002/jum.70581",
+   "pmcid": "",
+   "entry_date": "2026-12-02",
+   "had_abstract": true,
+   "include": true,
+   "ed_link": "children and adults undergoing closed reduction of distal radius fractures in the emergency department",
+   "exclude_reason": "",
+   "topics": [
+    "sedation_analgesia_procedures",
+    "imaging"
+   ],
+   "design": "sr_ma",
+   "multicenter": false,
+   "pocus": true,
+   "ai": false,
+   "clinical": {
+    "impact": 1,
+    "evidence": 2,
+    "relevance": 2,
+    "novelty": 0,
+    "rationale": "Low-certainty evidence suggests a small benefit of ultrasound for fracture reduction, but pediatric data are insufficient.",
+    "total": 5
+   },
+   "research": {
+    "method_novelty": 1,
+    "question_novelty": 1,
+    "rigor": 1,
+    "generativity": 1,
+    "rationale": "Standard systematic review with meta-analysis; highlights a gap in pediatric evidence.",
+    "total": 4
+   },
+   "one_line": "Ultrasound guidance may slightly improve first-attempt success for distal radius fracture reduction, but evidence in children is insufficient.",
+   "summary": null,
+   "methods_note": null
+  },
+  {
+   "pmid": "43109573",
+   "title": "Hip Effusion Ultrasound Measurements Associated with Septic Arthritis in Children: A Multicenter Retrospective Case Control Study.",
+   "journal": "J Ultrasound Med",
+   "journal_full": "Journal of ultrasound in medicine : official journal of the American Institute of Ultrasound in Medicine",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "keywords": [
+    "hip effusion",
+    "septic arthritis",
+    "transient synovitis"
+   ],
+   "language": "eng",
+   "authors": [
+    {
+     "name": "Riera A",
+     "affiliation": "Department of Pediatrics, Yale School of Medicine, New Haven, Connecticut, USA."
+    },
+    {
+     "name": "Malia L",
+     "affiliation": "Department of Emergency Medicine, Columbia University, New York, USA."
+    },
+    {
+     "name": "Rinaldi M",
+     "affiliation": "Department of Pediatrics, Medical University of South Carolina, Charleston, South Carolina, USA."
+    },
+    {
+     "name": "Jones R",
+     "affiliation": "Department of Pediatrics, Connecticut Children's, Hartford, Connecticut, USA."
+    },
+    {
+     "name": "Tay ET",
+     "affiliation": "Department of Emergency Medicine, New York University School of Medicine, New York, USA."
+    },
+    {
+     "name": "Firnberg M",
+     "affiliation": "Department of Emergency Medicine, University of California, San Francisco, California, USA."
+    },
+    {
+     "name": "Mak W",
+     "affiliation": "Department of Pediatrics, Cohen Children's Medical Center, Queens, New York, USA."
+    },
+    {
+     "name": "Chicaiza H",
+     "affiliation": "Department of Pediatrics, Connecticut Children's, Hartford, Connecticut, USA."
+    },
+    {
+     "name": "Moake M",
+     "affiliation": "Department of Pediatrics, Medical University of South Carolina, Charleston, South Carolina, USA."
+    },
+    {
+     "name": "Harper M",
+     "affiliation": "Department of Pediatrics, Yale School of Medicine, New Haven, Connecticut, USA."
+    },
+    {
+     "name": "Shabanova V",
+     "affiliation": "Department of Pediatrics, Yale School of Medicine, New Haven, Connecticut, USA."
+    },
+    {
+     "name": "Snelling PJ",
+     "affiliation": "Department of Emergency Medicine, Gold Coast University Hospital, Gold Coast, Queensland, Australia."
+    }
+   ],
+   "doi": "10.1002/jum.70579",
+   "pmcid": "",
+   "entry_date": "2026-11-30",
+   "had_abstract": true,
+   "include": true,
+   "ed_link": "children presenting to the pediatric ED with atraumatic limp and suspected septic arthritis",
+   "exclude_reason": "",
+   "topics": [
+    "infection_fever",
+    "imaging"
+   ],
+   "design": "case_control",
+   "multicenter": true,
+   "pocus": false,
+   "ai": false,
+   "clinical": {
+    "impact": 2,
+    "evidence": 1,
+    "relevance": 2,
+    "novelty": 0,
+    "rationale": "Multicenter retrospective data show ultrasound effusion measurements alone are weak discriminators for septic arthritis, but combining effusion size with CRP may support rule-in decisions in the ED.",
+    "total": 5
+   },
+   "research": {
+    "method_novelty": 1,
+    "question_novelty": 1,
+    "rigor": 1,
+    "generativity": 1,
+    "rationale": "Standard retrospective case-control design with ROC analysis; multicenter sample adds some rigor but the specific ultrasound measurements are not novel.",
+    "total": 4
+   },
+   "one_line": "Hip effusion ultrasound measurements had limited accuracy for septic arthritis; combining effusion ≥6.5 mm with CRP ≥30 mg/L improved specificity.",
+   "summary": null,
+   "methods_note": null
+  },
+  {
+   "pmid": "43108485",
+   "title": "How Does Using POCUS Impact the Care of Children With Pulled Elbow in the Pediatric Emergency Department: A Multicenter Retrospective Observational Study.",
+   "journal": "Pediatr Emerg Care",
+   "journal_full": "Pediatric emergency care",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "keywords": [
+    "POCUS",
+    "hook sign",
+    "length of stay",
+    "pulled elbow"
+   ],
+   "language": "eng",
+   "authors": [
+    {
+     "name": "McCreary DJ",
+     "affiliation": "Paediatric Emergency Department, Sunderland Royal Hospital, Sunderland and South Tyneside NHS Foundation Trust, Sunderland, United Kingdom."
+    },
+    {
+     "name": "Chan N",
+     "affiliation": "Paediatric Emergency Department, Royal Hospital for Children, NHS Greater Glasgow and Clyde, Glasgow, United Kingdom."
+    },
+    {
+     "name": "Pirwani S",
+     "affiliation": "Paediatric Emergency Department, Sunderland Royal Hospital, Sunderland and South Tyneside NHS Foundation Trust, Sunderland, United Kingdom."
+    },
+    {
+     "name": "Lowden S",
+     "affiliation": "Paediatric Emergency Department, Sunderland Royal Hospital, Sunderland and South Tyneside NHS Foundation Trust, Sunderland, United Kingdom."
+    },
+    {
+     "name": "Snook T",
+     "affiliation": "Paediatric Emergency Department, Sunderland Royal Hospital, Sunderland and South Tyneside NHS Foundation Trust, Sunderland, United Kingdom."
+    },
+    {
+     "name": "Rees J",
+     "affiliation": "Associate Professor in Applied Research Methodology at Sunderland University, Faculty of Health Sciences and Wellbeing, Sunderland, United Kingdom."
+    },
+    {
+     "name": "Mullen N",
+     "affiliation": "Paediatric Emergency Department, Sunderland Royal Hospital, Sunderland and South Tyneside NHS Foundation Trust, Sunderland, United Kingdom."
+    }
+   ],
+   "doi": "10.1097/PEC.0000000000003756",
+   "pmcid": "",
+   "entry_date": "2026-11-30",
+   "had_abstract": true,
+   "include": true,
+   "ed_link": "children presenting to the pediatric ED with suspected pulled elbow",
+   "topics": [
+    "trauma_injury",
+    "imaging"
+   ],
+   "design": "retrospective_cohort",
+   "multicenter": true,
+   "pocus": true,
+   "ai": false,
+   "clinical": {
+    "impact": 2,
+    "evidence": 1,
+    "relevance": 2,
+    "novelty": 0,
+    "rationale": "Retrospective comparison shows POCUS reduces x-rays and time to treatment, supporting protocol adoption but needing prospective confirmation.",
+    "total": 5
+   },
+   "research": {
+    "method_novelty": 1,
+    "question_novelty": 1,
+    "rigor": 1,
+    "generativity": 1,
+    "rationale": "Standard retrospective design with clear comparator; multicenter but non-randomized.",
+    "total": 4
+   },
+   "one_line": "In two UK PEDs, POCUS for suspected pulled elbow reduced x-ray use (2.8% vs 26.4%) and time to treatment (22 vs 42 min).",
+   "summary": null,
+   "methods_note": null
+  },
+  {
+   "pmid": "43131850",
+   "title": "Flexion-extension X-rays vs CT in the evaluation of cervical spine injury in pediatric trauma.",
+   "journal": "J Clin Neurosci",
+   "journal_full": "Journal of clinical neuroscience : official journal of the Neurosurgical Society of Australasia",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "keywords": [
+    "Cervical spine injury",
+    "Computed tomography",
+    "Flexion–extension",
+    "Pediatric trauma"
+   ],
+   "language": "eng",
+   "authors": [
+    {
+     "name": "Hess RM",
+     "affiliation": "Department of Neurosurgery, Jacobs School of Medicine and Biomedical Sciences, University at Buffalo, Buffalo, NY, USA."
+    },
+    {
+     "name": "Vallee E",
+     "affiliation": "Jacobs School of Medicine and Biomedical Sciences, University at Buffalo, Buffalo, NY, USA."
+    },
+    {
+     "name": "Soliman MAR",
+     "affiliation": "Department of Neurosurgery, Jacobs School of Medicine and Biomedical Sciences, University at Buffalo, Buffalo, NY, USA; Department of Neurosurgery, Faculty of Medicine, Cairo University, Cairo, Egypt."
+    },
+    {
+     "name": "Khan A",
+     "affiliation": "Department of Neurosurgery, Jacobs School of Medicine and Biomedical Sciences, University at Buffalo, Buffalo, NY, USA."
+    },
+    {
+     "name": "Onetto J",
+     "affiliation": "Jacobs School of Medicine and Biomedical Sciences, University at Buffalo, Buffalo, NY, USA."
+    },
+    {
+     "name": "Mullin JP",
+     "affiliation": "Department of Neurosurgery, Jacobs School of Medicine and Biomedical Sciences, University at Buffalo, Buffalo, NY, USA; Department of Biomedical Engineering, School of Engineering and Applied Sciences, University at Buffalo, Buffalo, NY, USA."
+    },
+    {
+     "name": "Pollina J",
+     "affiliation": "Department of Neurosurgery, Jacobs School of Medicine and Biomedical Sciences, University at Buffalo, Buffalo, NY, USA."
+    },
+    {
+     "name": "Reynolds RM",
+     "affiliation": "Department of Neurosurgery, Jacobs School of Medicine and Biomedical Sciences, University at Buffalo, Buffalo, NY, USA; Department of Neurosurgery, Golisano Children's Hospital, Buffalo, NY, USA. Electronic address: rreynolds@ubns.com."
+    }
+   ],
+   "doi": "10.1016/j.jocn.2026.112450",
+   "pmcid": "",
+   "entry_date": "2026-12-03",
+   "had_abstract": true,
+   "include": true,
+   "ed_link": "children presenting to the ED with acute cervical spine trauma being evaluated with CT or flexion-extension X-rays",
+   "exclude_reason": "",
+   "topics": [
+    "trauma_injury",
+    "imaging"
+   ],
+   "design": "diagnostic_accuracy",
+   "multicenter": false,
+   "pocus": false,
+   "ai": false,
+   "clinical": {
+    "impact": 2,
+    "evidence": 1,
+    "relevance": 2,
+    "novelty": 0,
+    "rationale": "Retrospective single-center comparison supports using CT over flexion-extension X-rays for acute pediatric cervical spine trauma, but does not change practice definitively.",
+    "total": 5
+   },
+   "research": {
+    "method_novelty": 1,
+    "question_novelty": 1,
+    "rigor": 1,
+    "generativity": 0,
+    "rationale": "Standard retrospective diagnostic accuracy design with MRI reference; question is confirmatory and limited by selection bias.",
+    "total": 3
+   },
+   "one_line": "In pediatric cervical spine trauma, CT was more sensitive than flexion-extension X-rays, which added little clinical information despite lower radiation.",
+   "summary": null,
+   "methods_note": null
+  },
+  {
+   "pmid": "43106463",
+   "title": "Acute Voluntary Self-Poisoning in Adolescents and Suicide Intent Assessment: A Prospective Study in the Emergency Department of the Mahmoud Yaacoub Emergency Medical Center.",
+   "journal": "Tunis Med",
+   "journal_full": "La Tunisie medicale",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "mesh": [
+    "Humans",
+    "Female",
+    "Adolescent",
+    "Prospective Studies",
+    "Suicide, Attempted",
+    "Poisoning",
+    "Emergency Service, Hospital",
+    "Male",
+    "Child",
+    "Young Adult",
+    "Emergency Room Visits",
+    "Suicidal Ideation"
+   ],
+   "keywords": [],
+   "language": "eng",
+   "authors": [
+    {
+     "name": "Jeddi C",
+     "affiliation": "Department of Emergency Medicine, Center of Mahmoud Yaacoub of Urgent Medical Assistance, Faculty of Medicine of Tunis, University of Tunis el Manar,Tunis, Tunisia."
+    },
+    {
+     "name": "Abidi S",
+     "affiliation": "Department of Emergency Medicine, Center of Mahmoud Yaacoub of Urgent Medical Assistance, Faculty of Medicine of Tunis, University of Tunis el Manar,Tunis, Tunisia."
+    },
+    {
+     "name": "Kilani M",
+     "affiliation": "Department of Emergency Medicine, Center of Mahmoud Yaacoub of Urgent Medical Assistance, Faculty of Medicine of Tunis, University of Tunis el Manar,Tunis, Tunisia."
+    },
+    {
+     "name": "Thabet H",
+     "affiliation": "Department of Emergency Medicine, Center of Mahmoud Yaacoub of Urgent Medical Assistance, Faculty of Medicine of Tunis, University of Tunis el Manar,Tunis, Tunisia."
+    }
+   ],
+   "doi": "10.62438/tunismed.v104i08.6753",
+   "pmcid": "PMC13750965",
+   "entry_date": "2026-11-28",
+   "had_abstract": true,
+   "include": true,
+   "ed_link": "adolescents presenting to the ED with voluntary self-poisoning",
+   "exclude_reason": "",
+   "topics": [
+    "toxicology",
+    "mental_behavioral"
+   ],
+   "design": "prospective_cohort",
+   "multicenter": false,
+   "pocus": false,
+   "ai": false,
+   "clinical": {
+    "impact": 2,
+    "evidence": 1,
+    "relevance": 2,
+    "novelty": 0,
+    "rationale": "Supports ED risk stratification for adolescent self-poisoning by confirming prior attempts and ingested dose as predictors of high suicide intent.",
+    "total": 5
+   },
+   "research": {
+    "method_novelty": 1,
+    "question_novelty": 1,
+    "rigor": 1,
+    "generativity": 0,
+    "rationale": "Standard single-center prospective design addressing a well-known question in a new setting, with adequate but not exceptional methods.",
+    "total": 3
+   },
+   "one_line": "In 246 adolescents with ED self-poisoning, prior attempts and toxic ingested doses predicted high suicide intent.",
+   "summary": null,
+   "methods_note": null
+  },
+  {
+   "pmid": "43135476",
+   "title": "Characteristics of children formally reported for suspected child abuse using a structured screening tool in a Korean pediatric emergency department: a retrospective observational study.",
+   "journal": "Transl Pediatr",
+   "journal_full": "Translational pediatrics",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "keywords": [
+    "Child abuse",
+    "child maltreatment",
+    "emergency departments (EDs)",
+    "pediatric emergency medicine",
+    "screening"
+   ],
+   "language": "eng",
+   "authors": [
+    {
+     "name": "Kim JY",
+     "affiliation": "Department of Emergency Medicine, CHA Bundang Medical Center, CHA University School of Medicine, Seongnam, Republic of Korea."
+    },
+    {
+     "name": "Kwon JH",
+     "affiliation": "Department of Emergency Medicine, CHA Bundang Medical Center, CHA University School of Medicine, Seongnam, Republic of Korea."
+    },
+    {
+     "name": "Kim MJ",
+     "affiliation": "Department of Emergency Medicine, CHA Bundang Medical Center, CHA University School of Medicine, Seongnam, Republic of Korea."
+    },
+    {
+     "name": "Park SH",
+     "affiliation": "Department of Emergency Medicine, CHA Bundang Medical Center, CHA University School of Medicine, Seongnam, Republic of Korea."
+    },
+    {
+     "name": "Byun YH",
+     "affiliation": "Department of Emergency Medicine, CHA Bundang Medical Center, CHA University School of Medicine, Seongnam, Republic of Korea."
+    },
+    {
+     "name": "Kim JH",
+     "affiliation": "Department of Emergency Medicine, CHA Bundang Medical Center, CHA University School of Medicine, Seongnam, Republic of Korea."
+    },
+    {
+     "name": "Kim SH",
+     "affiliation": "Department of Emergency Medicine, Korea University Anam Hospital, Seoul, Republic of Korea."
+    },
+    {
+     "name": "Paek SH",
+     "affiliation": "Department of Emergency Medicine, CHA Bundang Medical Center, CHA University School of Medicine, Seongnam, Republic of Korea."
+    },
+    {
+     "name": "Song HY",
+     "affiliation": "Department of Emergency Medicine, CHA Bundang Medical Center, CHA University School of Medicine, Seongnam, Republic of Korea."
+    }
+   ],
+   "doi": "10.21037/tp-2026-0815",
+   "pmcid": "PMC13833300",
+   "entry_date": "2026-12-04",
+   "had_abstract": true,
+   "include": true,
+   "ed_link": "children presenting to a pediatric ED with suspected child abuse screened by the FIND tool",
+   "exclude_reason": "",
+   "topics": [
+    "child_protection"
+   ],
+   "design": "retrospective_cohort",
+   "multicenter": false,
+   "pocus": false,
+   "ai": false,
+   "clinical": {
+    "impact": 1,
+    "evidence": 1,
+    "relevance": 2,
+    "novelty": 0,
+    "rationale": "Descriptive item-level patterns of a screening tool in reported cases; no diagnostic performance or practice-changing findings.",
+    "total": 4
+   },
+   "research": {
+    "method_novelty": 2,
+    "question_novelty": 2,
+    "rigor": 1,
+    "generativity": 1,
+    "rationale": "Uses bootstrap Jaccard co-occurrence to describe screening item patterns in a Korean PED, but single-center and descriptive.",
+    "total": 6
+   },
+   "one_line": "In a Korean PED, children reported for suspected abuse had heterogeneous FIND screening patterns; injury-related items were most frequent.",
+   "summary": null,
+   "methods_note": null
+  },
+  {
+   "pmid": "43117735",
+   "title": "Dental Service Use Among Medicaid Beneficiaries With Intellectual and Developmental Disabilities.",
+   "journal": "JAMA Netw Open",
+   "journal_full": "JAMA network open",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "mesh": [
+    "Medicaid",
+    "Persons with Intellectual Disabilities",
+    "Developmental Disabilities",
+    "Patient Acceptance of Health Care",
+    "Humans",
+    "Male",
+    "Female",
+    "Child",
+    "Adolescent",
+    "Young Adult",
+    "Adult",
+    "Intellectual Disability",
+    "United States",
+    "Dental Care for Persons with Disabilities",
+    "Cross-Sectional Studies"
+   ],
+   "keywords": [],
+   "language": "eng",
+   "authors": [
+    {
+     "name": "Shukla A",
+     "affiliation": "Department of Oral Health Sciences, Temple University Maurice H. Kornberg School of Dentistry, Philadelphia, Pennsylvania."
+    },
+    {
+     "name": "Shoff C",
+     "affiliation": "Independent consultant, Baltimore, Maryland."
+    },
+    {
+     "name": "Qu L",
+     "affiliation": "Independent consultant, Baltimore, Maryland."
+    },
+    {
+     "name": "Chalmers NI",
+     "affiliation": "Overjet, San Francisco, California."
+    }
+   ],
+   "doi": "10.1001/jamanetworkopen.2026.45560",
+   "pmcid": "PMC13824998",
+   "entry_date": "2026-12-01",
+   "had_abstract": true,
+   "include": true,
+   "ed_link": "ED visits for nontraumatic dental conditions among Medicaid youth with intellectual and developmental disabilities",
+   "topics": [
+    "ed_operations_quality",
+    "equity_access"
+   ],
+   "design": "cross_sectional",
+   "multicenter": true,
+   "pocus": false,
+   "ai": false,
+   "clinical": {
+    "impact": 1,
+    "evidence": 1,
+    "relevance": 2,
+    "novelty": 0,
+    "rationale": "Large cross-sectional study showing higher ED dental visit odds in youth with IDD, informing care coordination.",
+    "total": 4
+   },
+   "research": {
+    "method_novelty": 1,
+    "question_novelty": 2,
+    "rigor": 2,
+    "generativity": 1,
+    "rationale": "National claims analysis with robust adjustments, novel focus on IDD youth and ED dental visits.",
+    "total": 6
+   },
+   "one_line": "Medicaid youth with intellectual/developmental disabilities have higher odds of ED visits for dental conditions than those without IDD.",
+   "summary": {
+    "why_it_matters": "This large national study provides new data on dental care patterns for Medicaid beneficiaries with intellectual and developmental disabilities (IDD), highlighting disparities in emergency department use for dental problems among youth.",
+    "design": "Cross-sectional analysis of 2021 Medicaid claims from 41 states, comparing youth and adults with and without IDD using adjusted logistic regression.",
+    "key_findings": "Among 28.5 million youth and 28.9 million adults, those with IDD had higher odds of any dental service use (youth aOR 1.20, adults 2.34) and oral evaluations (youth 1.19, adults 2.52). However, youth with IDD had higher odds of nontraumatic dental condition ED visits (aOR 1.48), while adults with IDD had lower odds (aOR 0.53).",
+    "bottom_line": "Medicaid beneficiaries with IDD use more dental services overall, but youth with IDD are more likely to visit the ED for dental problems, suggesting gaps in continuity of care."
+   },
+   "methods_note": "Medicaid claims (T-MSIS) + cross-sectional logistic regression"
+  },
+  {
+   "pmid": "43114152",
+   "title": "Diagnostic performance of GPT-5.2 ınstant for pediatric elbow fracture detection on radiographs: a prospective single-center diagnostic accuracy study.",
+   "journal": "BMC Med Imaging",
+   "journal_full": "BMC medical imaging",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "mesh": [
+    "Humans",
+    "Prospective Studies",
+    "Child, Preschool",
+    "Child",
+    "Adolescent",
+    "Infant",
+    "Female",
+    "Male",
+    "Sensitivity and Specificity",
+    "Large Language Models",
+    "Elbow Fractures",
+    "Elbow Injuries",
+    "Radiography",
+    "Infant, Newborn",
+    "Radiographic Image Interpretation, Computer-Assisted"
+   ],
+   "keywords": [
+    "Diagnostic accuracy",
+    "Emergency department",
+    "GPT-5.2 ınstant",
+    "Multimodal large language model",
+    "Pediatric elbow fracture",
+    "Radiography"
+   ],
+   "language": "eng",
+   "authors": [
+    {
+     "name": "Taş O",
+     "affiliation": "Department of Emergency Medicine, Van Training and Research Hospital, University of Health Sciences, Van, TR65170, Türkiye."
+    },
+    {
+     "name": "Yorgun M",
+     "affiliation": "Department of Emergency Medicine, Van Training and Research Hospital, University of Health Sciences, Van, TR65170, Türkiye. dryorgun1991@gmail.com."
+    },
+    {
+     "name": "Aktaş RS",
+     "affiliation": "Department of Emergency Medicine, Van Training and Research Hospital, University of Health Sciences, Van, TR65170, Türkiye."
+    },
+    {
+     "name": "Büyükkaya MŞ",
+     "affiliation": "Department of Emergency Medicine, Van Training and Research Hospital, University of Health Sciences, Van, TR65170, Türkiye."
+    },
+    {
+     "name": "Şahin M",
+     "affiliation": "Department of Emergency Medicine, Van Training and Research Hospital, University of Health Sciences, Van, TR65170, Türkiye."
+    }
+   ],
+   "doi": "10.1186/s12880-026-02788-0",
+   "pmcid": "PMC13818522",
+   "entry_date": "2026-12-01",
+   "had_abstract": true,
+   "include": true,
+   "ed_link": "children presenting to the ED with acute elbow trauma",
+   "topics": [
+    "imaging",
+    "trauma_injury"
+   ],
+   "design": "diagnostic_accuracy",
+   "multicenter": false,
+   "pocus": false,
+   "ai": true,
+   "clinical": {
+    "impact": 1,
+    "evidence": 1,
+    "relevance": 2,
+    "novelty": 0,
+    "rationale": "Demonstrates limitations of AI for fracture detection; not yet practice-changing but informs potential use.",
+    "total": 4
+   },
+   "research": {
+    "method_novelty": 3,
+    "question_novelty": 1,
+    "rigor": 1,
+    "generativity": 1,
+    "rationale": "Novel application of a multimodal LLM to pediatric radiographs; single-center but prospective; suggests clinician-AI collaboration.",
+    "total": 6
+   },
+   "one_line": "GPT-5.2 Instant had limited sensitivity (56%) for detecting pediatric elbow fractures on radiographs, insufficient for independent use.",
+   "summary": null,
+   "methods_note": null
+  },
+  {
+   "pmid": "43134990",
+   "title": "Children With Severe Dengue Managed via Telemedicine.",
+   "journal": "J Trop Med",
+   "journal_full": "Journal of tropical medicine",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "keywords": [
+    "colloids",
+    "prolonged shock",
+    "severe bleeding",
+    "severe dengue",
+    "telemedicine"
+   ],
+   "language": "eng",
+   "authors": [
+    {
+     "name": "Lee SW",
+     "affiliation": "Tengku Ampuan Rahimah Hospital Klang Selangor Malaysia htar.moh.gov.my."
+    },
+    {
+     "name": "Eg KP",
+     "affiliation": "Faculty of Medicine Universiti Malaya Federal Territory of Kuala Lumpur Malaysia um.edu.my."
+    },
+    {
+     "name": "Ramakrishnan A",
+     "affiliation": "Hospital Ampang Ampang Jaya Selangor Malaysia."
+    },
+    {
+     "name": "Azanan MSB",
+     "affiliation": "Faculty of Medicine Universiti Malaya Federal Territory of Kuala Lumpur Malaysia um.edu.my."
+    },
+    {
+     "name": "Abdul Jalal MI",
+     "affiliation": "Department of Obstetrics and Gynaecology Faculty of Medicine Hospital Canselor Tuanku Muhriz Universiti Kebangsaan Malaysia Cheras Federal Territory of Kuala Lumpur Malaysia ukm.my."
+    },
+    {
+     "name": "Lum LCS",
+     "affiliation": "Faculty of Medicine Universiti Malaya Federal Territory of Kuala Lumpur Malaysia um.edu.my."
+    }
+   ],
+   "doi": "10.1155/jotm/8031863",
+   "pmcid": "PMC13831614",
+   "entry_date": "2026-12-04",
+   "had_abstract": true,
+   "include": true,
+   "ed_link": "children with severe dengue and shock managed in hospital, often presenting to the ED",
+   "topics": [
+    "infection_fever",
+    "resuscitation_critical"
+   ],
+   "design": "retrospective_cohort",
+   "multicenter": false,
+   "pocus": false,
+   "ai": false,
+   "clinical": {
+    "impact": 1,
+    "evidence": 1,
+    "relevance": 2,
+    "novelty": 0,
+    "rationale": "Descriptive case series; provides background on telemedicine-guided stratification for dengue shock but does not change practice.",
+    "total": 4
+   },
+   "research": {
+    "method_novelty": 1,
+    "question_novelty": 2,
+    "rigor": 1,
+    "generativity": 1,
+    "rationale": "Standard retrospective design applied to a novel telemedicine approach for pediatric dengue shock; small sample limits rigor but suggests follow-up studies.",
+    "total": 5
+   },
+   "one_line": "A small retrospective case series suggests telemedicine-supported stratification may help distinguish occult bleeding from plasma leakage in pediatric dengue shock.",
+   "summary": null,
+   "methods_note": null
+  },
+  {
+   "pmid": "43130607",
+   "title": "Poisoning exposures in primary/elementary aged school children reported to a regional toxicology service.",
+   "journal": "Clin Toxicol (Phila)",
+   "journal_full": "Clinical toxicology (Philadelphia, Pa.)",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "keywords": [
+    "Accidental",
+    "Dexamfetamine (Dexamphetamine)",
+    "Lisdexamfetamine (Lisdexamphetamine)",
+    "dystonic reaction",
+    "paediatric",
+    "poisoning",
+    "toxicology service"
+   ],
+   "language": "eng",
+   "authors": [
+    {
+     "name": "Downes MA",
+     "affiliation": "Hunter Area Toxicology Service, Department of Clinical Toxicology, Calvary Mater Newcastle, Waratah, New South Wales, Australia."
+    },
+    {
+     "name": "Jack D",
+     "affiliation": "Emergency Department, Calvary Mater Newcastle, Waratah, New South Wales, Australia."
+    },
+    {
+     "name": "McArdle K",
+     "affiliation": "Hunter Area Toxicology Service, Department of Clinical Toxicology, Calvary Mater Newcastle, Waratah, New South Wales, Australia."
+    },
+    {
+     "name": "Lovett C",
+     "affiliation": "Hunter Area Toxicology Service, Department of Clinical Toxicology, Calvary Mater Newcastle, Waratah, New South Wales, Australia."
+    },
+    {
+     "name": "Berling I",
+     "affiliation": "Hunter Area Toxicology Service, Department of Clinical Toxicology, Calvary Mater Newcastle, Waratah, New South Wales, Australia."
+    },
+    {
+     "name": "Isbister GK",
+     "affiliation": "Hunter Area Toxicology Service, Department of Clinical Toxicology, Calvary Mater Newcastle, Waratah, New South Wales, Australia."
+    }
+   ],
+   "doi": "10.1080/15563650.2026.2762171",
+   "pmcid": "",
+   "entry_date": "2026-12-03",
+   "had_abstract": true,
+   "include": true,
+   "ed_link": "children aged 7-11 years with poisoning exposures presenting to the ED and reported to a toxicology service",
+   "exclude_reason": "",
+   "topics": [
+    "toxicology"
+   ],
+   "design": "retrospective_cohort",
+   "multicenter": false,
+   "pocus": false,
+   "ai": false,
+   "clinical": {
+    "impact": 1,
+    "evidence": 1,
+    "relevance": 2,
+    "novelty": 0,
+    "rationale": "Describes patterns of poisoning in a specific age group, mostly minor effects, but highlights therapeutic errors.",
+    "total": 4
+   },
+   "research": {
+    "method_novelty": 1,
+    "question_novelty": 2,
+    "rigor": 1,
+    "generativity": 1,
+    "rationale": "Retrospective database review of a specific age group, adds data but limited by single center.",
+    "total": 5
+   },
+   "one_line": "Poisoning in 7-11 year olds is uncommon, mostly minor, but therapeutic errors with ADHD medications are overrepresented.",
+   "summary": null,
+   "methods_note": null
+  },
+  {
+   "pmid": "43125935",
+   "title": "What are the barriers and facilitators to recognising and reporting of child abuse by acute hospital-based health and social care professionals? A scoping review.",
+   "journal": "Child Abuse Negl",
+   "journal_full": "Child abuse & neglect",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "keywords": [
+    "Acute hospital setting",
+    "Child abuse and Neglect",
+    "Socio-cultural influences",
+    "mandatory reporting"
+   ],
+   "language": "eng",
+   "authors": [
+    {
+     "name": "Roe S",
+     "affiliation": "School of Nursing Midwifery and Health Systems, University College Dublin, Ireland. Electronic address: susan.roe@ucdconnect.ie."
+    },
+    {
+     "name": "Somanadhan S",
+     "affiliation": "School of Nursing Midwifery and Health Systems, University College Dublin, Ireland. Electronic address: suja.somanadhan@ucd.ie."
+    },
+    {
+     "name": "Roarty S",
+     "affiliation": "Children's Health Ireland, Tallaght, Dublin, Ireland. Electronic address: Sarah.roarty@childrenshealthireland.ie."
+    },
+    {
+     "name": "Hickson J",
+     "affiliation": "School of Nursing Midwifery and Health Systems, University College Dublin, Ireland. Electronic address: jim.hickson1@ucdconnect.ie."
+    },
+    {
+     "name": "Gilmore B",
+     "affiliation": "School of Nursing Midwifery and Health Systems, University College Dublin, Ireland. Electronic address: brynne.gilmore@ucd.ie."
+    }
+   ],
+   "doi": "10.1016/j.chiabu.2026.108423",
+   "pmcid": "",
+   "entry_date": "2026-12-02",
+   "had_abstract": true,
+   "include": true,
+   "ed_link": "acute hospital-based professionals, including ED clinicians, recognizing and reporting suspected child abuse",
+   "exclude_reason": "",
+   "topics": [
+    "child_protection",
+    "ed_operations_quality"
+   ],
+   "design": "sr_ma",
+   "multicenter": false,
+   "pocus": false,
+   "ai": false,
+   "clinical": {
+    "impact": 1,
+    "evidence": 1,
+    "relevance": 2,
+    "novelty": 0,
+    "rationale": "Synthesizes barriers and facilitators to child abuse recognition and reporting in acute hospitals, useful for ED-based quality improvement but not a direct practice change.",
+    "total": 4
+   },
+   "research": {
+    "method_novelty": 1,
+    "question_novelty": 2,
+    "rigor": 1,
+    "generativity": 1,
+    "rationale": "Systematic scoping review following JBI guidelines; standard method but maps a broad evidence gap in acute hospital child protection.",
+    "total": 5
+   },
+   "one_line": "A scoping review of 24 studies found acute hospital staff face many barriers to recognizing and reporting child abuse, including training gaps, diagnostic uncertainty, and fear of repercussions.",
+   "summary": null,
+   "methods_note": null
+  },
+  {
+   "pmid": "43118774",
+   "title": "Predictors of consultation, cranial CT, and revision in pediatric emergency department visits for ventriculoperitoneal shunts.",
+   "journal": "Am J Emerg Med",
+   "journal_full": "The American journal of emergency medicine",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "keywords": [
+    "Computed tomography",
+    "Hydrocephalus",
+    "Neurosurgical consultation",
+    "Pediatric emergency department",
+    "Seizure",
+    "Triage",
+    "Ventriculoperitoneal shunt"
+   ],
+   "language": "eng",
+   "authors": [
+    {
+     "name": "Besnek A",
+     "affiliation": "Department of Neurosurgery, Ankara Etlik City Hospital, Ankara, Turkey."
+    },
+    {
+     "name": "Kılıç M",
+     "affiliation": "Department of Pediatrics, Şanlıurfa Training and Research Hospital, Şanlıurfa, Turkey."
+    },
+    {
+     "name": "Ünal B",
+     "affiliation": "Department of Pediatrics, Şanlıurfa Training and Research Hospital, Şanlıurfa, Turkey."
+    },
+    {
+     "name": "Zeydoğlu Ü",
+     "affiliation": "Department of Neurosurgery, Kayseri Training and Research Hospital, Kayseri, Turkey."
+    },
+    {
+     "name": "Erdoğan B",
+     "affiliation": "Department of Neurosurgery, Stanford University, Stanford, CA, United States of America. Electronic address: dr.baris.erdogan@gmail.com."
+    }
+   ],
+   "doi": "10.1016/j.ajem.2026.11.010",
+   "pmcid": "",
+   "entry_date": "2026-12-01",
+   "had_abstract": true,
+   "include": true,
+   "ed_link": "children presenting to the ED with ventriculoperitoneal shunts and possible malfunction",
+   "topics": [
+    "neurology",
+    "imaging",
+    "ed_operations_quality"
+   ],
+   "design": "retrospective_cohort",
+   "multicenter": false,
+   "pocus": false,
+   "ai": false,
+   "clinical": {
+    "impact": 2,
+    "evidence": 1,
+    "relevance": 1,
+    "novelty": 0,
+    "rationale": "Supports ED triage and imaging decisions for VP shunt visits, but is single-center and largely confirms classic warning signs.",
+    "total": 4
+   },
+   "research": {
+    "method_novelty": 1,
+    "question_novelty": 2,
+    "rigor": 1,
+    "generativity": 1,
+    "rationale": "Standard retrospective design with a useful focus on arrival complaints rather than discharge diagnoses, prompting prospective radiation-sparing studies.",
+    "total": 5
+   },
+   "one_line": "In children with VP shunts in the ED, classic warning signs predicted consultation and revision; seizure predicted CT but not revision.",
+   "summary": null,
+   "methods_note": null
+  },
+  {
+   "pmid": "43114372",
+   "title": "Adolescent arm wrestling-related medial epicondyle fractures: carrying angle and body mass index as associated anatomic and anthropometric factors.",
+   "journal": "J Orthop Surg Res",
+   "journal_full": "Journal of orthopaedic surgery and research",
+   "pub_types": [
+    "Journal Article",
+    "Multicenter Study"
+   ],
+   "mesh": [
+    "Humans",
+    "Body Mass Index",
+    "Adolescent",
+    "Case-Control Studies",
+    "Female",
+    "Wrestling",
+    "Male",
+    "Humeral Fractures, Distal",
+    "Weight-Bearing",
+    "Anthropometry",
+    "Humeral Fractures"
+   ],
+   "keywords": [
+    "Adolescent",
+    "Arm wrestling",
+    "Body mass index",
+    "Carrying angle",
+    "Medial epicondyle fracture",
+    "Risk factors"
+   ],
+   "language": "eng",
+   "authors": [
+    {
+     "name": "Park I",
+     "affiliation": "Department of Orthopedic Surgery, Bucheon St. Mary's Hospital, College of Medicine, The Catholic University of Korea, 327, Sosa-Ro, Bucheon-Si, Gyeonggi-Do, 14647, Republic of Korea."
+    },
+    {
+     "name": "Cho SH",
+     "affiliation": "Department of Orthopedic Surgery, Seoul St. Mary's Hospital, College of Medicine, The Catholic University of Korea, Seoul, Republic of Korea."
+    },
+    {
+     "name": "Park HY",
+     "affiliation": "Department of Orthopedic Surgery, Uijeongbu St. Mary's Hospital, College of Medicine, The Catholic University of Korea, Uijeongbu-Si, Gyoenggi-Do, Republic of Korea."
+    },
+    {
+     "name": "Im JH",
+     "affiliation": "Department of Orthopedic Surgery, Yeouido St. Mary's Hospital, College of Medicine, The Catholic University of Korea, Seoul, Republic of Korea."
+    },
+    {
+     "name": "Joo SY",
+     "affiliation": "Department of Orthopedic Surgery, Incheon St. Mary's Hospital, College of Medicine, The Catholic University of Korea, Inchoen, Republic of Korea."
+    },
+    {
+     "name": "Park IJ",
+     "affiliation": "Department of Orthopedic Surgery, Bucheon St. Mary's Hospital, College of Medicine, The Catholic University of Korea, 327, Sosa-Ro, Bucheon-Si, Gyeonggi-Do, 14647, Republic of Korea."
+    },
+    {
+     "name": "Jeong C",
+     "affiliation": "Department of Orthopedic Surgery, Bucheon St. Mary's Hospital, College of Medicine, The Catholic University of Korea, 327, Sosa-Ro, Bucheon-Si, Gyeonggi-Do, 14647, Republic of Korea. changhoonj@gmail.com."
+    }
+   ],
+   "doi": "10.1186/s13018-026-07234-z",
+   "pmcid": "PMC13821905",
+   "entry_date": "2026-12-01",
+   "had_abstract": true,
+   "include": true,
+   "ed_link": "adolescents presenting to the ED with arm wrestling-related elbow injuries",
+   "topics": [
+    "trauma_injury"
+   ],
+   "design": "case_control",
+   "multicenter": true,
+   "pocus": false,
+   "ai": false,
+   "clinical": {
+    "impact": 1,
+    "evidence": 1,
+    "relevance": 1,
+    "novelty": 1,
+    "rationale": "Identifies risk factors for a rare injury pattern; unlikely to change immediate ED practice.",
+    "total": 4
+   },
+   "research": {
+    "method_novelty": 1,
+    "question_novelty": 2,
+    "rigor": 1,
+    "generativity": 1,
+    "rationale": "Standard case-control design; novel question in a rare injury; small sample but multicenter.",
+    "total": 5
+   },
+   "one_line": "Increased carrying angle and higher BMI are associated with medial epicondyle fractures from arm wrestling in adolescents.",
+   "summary": null,
+   "methods_note": null
+  },
+  {
+   "pmid": "43127456",
+   "title": "Epidemiology, factors associated with in-hospital survival, and outcomes of fall-related injuries in Mogadishu, Somalia: a retrospective cohort study.",
+   "journal": "BMC Public Health",
+   "journal_full": "BMC public health",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "mesh": [
+    "Humans",
+    "Accidental Falls",
+    "Male",
+    "Retrospective Studies",
+    "Female",
+    "Somalia",
+    "Adult",
+    "Adolescent",
+    "Young Adult",
+    "Child",
+    "Child, Preschool",
+    "Infant",
+    "Hospital Mortality",
+    "Wounds and Injuries",
+    "Risk Factors"
+   ],
+   "keywords": [
+    "Epidemiology",
+    "Fall injuries",
+    "Occupational injuries",
+    "Polytrauma",
+    "Public health",
+    "Somalia",
+    "Trauma"
+   ],
+   "language": "eng",
+   "authors": [
+    {
+     "name": "Adan HAA",
+     "affiliation": "Faculty of Graduate Studies and Research, Somali National University, Afisyoni Road, Waberi, Mogadishu, Somalia. xsnkheyr@gmail.com."
+    },
+    {
+     "name": "Isak AA",
+     "affiliation": "Department of Emergency Medicine, Mogadishu Somali Turkiye Recep Tayyip Erdogan Training and Research Hospital, Mogadishu, Somalia."
+    },
+    {
+     "name": "Hassan GD",
+     "affiliation": "Faculty of Graduate Studies and Research, Somali National University, Afisyoni Road, Waberi, Mogadishu, Somalia."
+    }
+   ],
+   "doi": "10.1186/s12889-026-29139-6",
+   "pmcid": "PMC13832117",
+   "entry_date": "2026-12-02",
+   "had_abstract": true,
+   "include": true,
+   "ed_link": "children presenting to the ED with fall-related injuries in Mogadishu",
+   "exclude_reason": "",
+   "topics": [
+    "trauma_injury"
+   ],
+   "design": "retrospective_cohort",
+   "multicenter": false,
+   "pocus": false,
+   "ai": false,
+   "clinical": {
+    "impact": 1,
+    "evidence": 1,
+    "relevance": 2,
+    "novelty": 0,
+    "rationale": "Descriptive epidemiology of fall injuries; provides background but does not change practice.",
+    "total": 4
+   },
+   "research": {
+    "method_novelty": 1,
+    "question_novelty": 1,
+    "rigor": 1,
+    "generativity": 1,
+    "rationale": "Standard retrospective design in a novel setting; suggests trauma system improvements.",
+    "total": 4
+   },
+   "one_line": "Fall-related injuries in Mogadishu commonly affect children; ground-level falls and fractures predominate, with 4.3% in-hospital mortality.",
+   "summary": null,
+   "methods_note": null
+  },
+  {
+   "pmid": "43118337",
+   "title": "Informal Consults Between Pediatric Emergency Medicine and Dermatology at a Children's Hospital: Retrospective Review.",
+   "journal": "JMIR Dermatol",
+   "journal_full": "JMIR dermatology",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "mesh": [
+    "Humans",
+    "Dermatology",
+    "Retrospective Studies",
+    "Referral and Consultation",
+    "Hospitals, Pediatric",
+    "Skin Diseases",
+    "Child",
+    "Pediatric Emergency Medicine",
+    "Female",
+    "Remote Consultation"
+   ],
+   "keywords": [
+    "informal consultation",
+    "pediatric dermatology",
+    "pediatric emergency",
+    "shared decision-making",
+    "teledermatology"
+   ],
+   "language": "eng",
+   "authors": [
+    {
+     "name": "Qureshi A",
+     "affiliation": "Medical College of Wisconsin, 8701 Watertown Plank Rd, Milwaukee, WI, 53226, United States, 1-414-955-2822."
+    },
+    {
+     "name": "Chiu YE",
+     "affiliation": "Department of Dermatology, Division of Pediatric Dermatology, Medical College of Wisconsin, 8701 Watertown Plank Rd, Milwaukee, WI, 53226, United States, 1-414-955-2822."
+    },
+    {
+     "name": "Goeser LE",
+     "affiliation": "Department of Dermatology, Division of Pediatric Dermatology, Medical College of Wisconsin, 8701 Watertown Plank Rd, Milwaukee, WI, 53226, United States, 1-414-955-2822."
+    }
+   ],
+   "doi": "10.2196/107977",
+   "pmcid": "PMC13822959",
+   "entry_date": "2026-12-01",
+   "had_abstract": true,
+   "include": true,
+   "ed_link": "informal telephone consultations between pediatric emergency medicine and dermatology for children in the ED",
+   "topics": [
+    "ed_operations_quality"
+   ],
+   "design": "retrospective_cohort",
+   "multicenter": false,
+   "pocus": false,
+   "ai": false,
+   "clinical": {
+    "impact": 1,
+    "evidence": 1,
+    "relevance": 2,
+    "novelty": 0,
+    "rationale": "Descriptive study of informal consults, provides background on teledermatology practices in PEM.",
+    "total": 4
+   },
+   "research": {
+    "method_novelty": 1,
+    "question_novelty": 1,
+    "rigor": 1,
+    "generativity": 1,
+    "rationale": "Standard retrospective review of a common practice, with potential for follow-up on standardization.",
+    "total": 4
+   },
+   "one_line": "Informal teledermatology consults from pediatric ED to dermatology show moderate diagnostic concordance, suggesting need for standardized practices.",
+   "summary": null,
+   "methods_note": null
+  },
+  {
+   "pmid": "43112248",
+   "title": "Emergency department management of febrile neutropenia: Adherence, timeliness, and exploratory analysis of protocol deviation in a tertiary care centre.",
+   "journal": "PLoS One",
+   "journal_full": "PloS one",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "mesh": [
+    "Humans",
+    "Febrile Neutropenia",
+    "Female",
+    "Tertiary Care Centers",
+    "Retrospective Studies",
+    "Anti-Bacterial Agents",
+    "Emergency Service, Hospital",
+    "Male",
+    "Adult",
+    "Middle Aged",
+    "Adolescent",
+    "Guideline Adherence",
+    "Saudi Arabia",
+    "Child",
+    "Young Adult",
+    "Treatment Delay",
+    "Cefepime",
+    "Time Factors"
+   ],
+   "keywords": [],
+   "language": "eng",
+   "authors": [
+    {
+     "name": "Nassar W",
+     "affiliation": "College of Medicine, Alfaisal University, Riyadh, Saudi Arabia."
+    },
+    {
+     "name": "Farhan KAA",
+     "affiliation": "King Faisal Specialist Hospital & Research Centre, Riyadh, Saudi Arabia."
+    },
+    {
+     "name": "Khokhar AA",
+     "affiliation": "Hamad Medical Corporation, Doha, Qatar."
+    },
+    {
+     "name": "Adwan KN",
+     "affiliation": "College of Medicine, Alfaisal University, Riyadh, Saudi Arabia."
+    },
+    {
+     "name": "Comert A",
+     "affiliation": "College of Medicine, Alfaisal University, Riyadh, Saudi Arabia."
+    },
+    {
+     "name": "Badran KA",
+     "affiliation": "College of Medicine, Alfaisal University, Riyadh, Saudi Arabia."
+    },
+    {
+     "name": "Hakam Q",
+     "affiliation": "College of Medicine, Alfaisal University, Riyadh, Saudi Arabia."
+    },
+    {
+     "name": "Nauman Qureshi M",
+     "affiliation": "Emergency Medicine Department, King Faisal Specialist Hospital & Research Centre, Riyadh, Saudi Arabia."
+    }
+   ],
+   "doi": "10.1371/journal.pone.0362605",
+   "pmcid": "PMC13819345",
+   "entry_date": "2026-11-30",
+   "had_abstract": true,
+   "include": true,
+   "ed_link": "children presenting to the ED with febrile neutropenia and requiring timely empiric antibiotics",
+   "exclude_reason": "",
+   "topics": [
+    "infection_fever",
+    "ed_operations_quality"
+   ],
+   "design": "retrospective_cohort",
+   "multicenter": false,
+   "pocus": false,
+   "ai": false,
+   "clinical": {
+    "impact": 2,
+    "evidence": 1,
+    "relevance": 1,
+    "novelty": 0,
+    "rationale": "Identifies real-world ED antibiotic adherence gaps in febrile neutropenia, including lower adherence in children, supporting targeted QI but not changing immediate practice.",
+    "total": 4
+   },
+   "research": {
+    "method_novelty": 1,
+    "question_novelty": 1,
+    "rigor": 1,
+    "generativity": 1,
+    "rationale": "Standard single-center retrospective protocol-adherence study with a useful pediatric subgroup analysis and clear QI follow-up implications.",
+    "total": 4
+   },
+   "one_line": "In a single-center ED, only 69% of febrile neutropenia patients received guideline-concordant antibiotics, and children had lower adherence than adults.",
+   "summary": null,
+   "methods_note": null
+  },
+  {
+   "pmid": "43128858",
+   "title": "Epidemiology and mechanisms of traumatic pediatric spinal cord injury: A population-based retrospective analysis of Texas trauma registry.",
+   "journal": "Neurotrauma Rep",
+   "journal_full": "Neurotrauma reports",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "keywords": [
+    "Adolescent",
+    "Epidemiology",
+    "Pediatrics",
+    "Spinal Cord Injuries",
+    "transportation injuries",
+    "wounds and injuries"
+   ],
+   "language": "eng",
+   "authors": [
+    {
+     "name": "Elizondo V",
+     "affiliation": "School of Medicine, Neurology and Behavioral Health Integrated Service Unit, University of Texas Rio Grande Valley, Harlingen, TX, USA."
+    },
+    {
+     "name": "Bonilla P",
+     "affiliation": "School of Medicine, Neurology and Behavioral Health Integrated Service Unit, University of Texas Rio Grande Valley, Harlingen, TX, USA."
+    },
+    {
+     "name": "Salinas D",
+     "affiliation": "School of Medicine, Neurology and Behavioral Health Integrated Service Unit, University of Texas Rio Grande Valley, Harlingen, TX, USA."
+    },
+    {
+     "name": "Murambadoro A",
+     "affiliation": "School of Medicine, Neurology and Behavioral Health Integrated Service Unit, University of Texas Rio Grande Valley, Harlingen, TX, USA."
+    },
+    {
+     "name": "Garcia Valdez K",
+     "affiliation": "School of Medicine, Neurology and Behavioral Health Integrated Service Unit, University of Texas Rio Grande Valley, Harlingen, TX, USA."
+    },
+    {
+     "name": "Martin B",
+     "affiliation": "School of Medicine, Neurology and Behavioral Health Integrated Service Unit, University of Texas Rio Grande Valley, Harlingen, TX, USA."
+    },
+    {
+     "name": "Phillipp Vierra T",
+     "affiliation": "School of Medicine, Primary and Integrated Care Integrated Service Unit, University of Texas Rio Grande Valley, Edinburg, TX, USA."
+    },
+    {
+     "name": "Woodliff B",
+     "affiliation": "School of Medicine, Neurology and Behavioral Health Integrated Service Unit, University of Texas Rio Grande Valley, Harlingen, TX, USA."
+    },
+    {
+     "name": "Gadad BS",
+     "affiliation": "School of Medicine, Medical Education Integrated Service Unit, University of Texas Rio Grande Valley, Edinburg, TX, USA."
+    },
+    {
+     "name": "Potter-Baker KA",
+     "affiliation": "School of Medicine, Neurology and Behavioral Health Integrated Service Unit, University of Texas Rio Grande Valley, Harlingen, TX, USA."
+    }
+   ],
+   "doi": "10.1177/2689288X261496823",
+   "pmcid": "PMC13824581",
+   "entry_date": "2026-12-03",
+   "had_abstract": true,
+   "include": true,
+   "ed_link": "children with traumatic spinal cord injury presenting to trauma centers/ED",
+   "exclude_reason": "",
+   "topics": [
+    "trauma_injury"
+   ],
+   "design": "retrospective_cohort",
+   "multicenter": true,
+   "pocus": false,
+   "ai": false,
+   "clinical": {
+    "impact": 1,
+    "evidence": 1,
+    "relevance": 2,
+    "novelty": 0,
+    "rationale": "Epidemiology of pediatric tSCI from a state trauma registry; informs prevention but does not change acute ED management.",
+    "total": 4
+   },
+   "research": {
+    "method_novelty": 1,
+    "question_novelty": 1,
+    "rigor": 1,
+    "generativity": 0,
+    "rationale": "Standard retrospective registry analysis with descriptive and regression methods; confirms known mechanisms and trends.",
+    "total": 3
+   },
+   "one_line": "Transport-related injuries are the leading cause of pediatric traumatic spinal cord injury, with increased odds after 2022.",
+   "summary": null,
+   "methods_note": null
+  },
+  {
+   "pmid": "43108857",
+   "title": "Does End-of-Therapy-Anchored Follow-up Bias Comparisons of Antibiotic Duration in Acute Otitis Media?",
+   "journal": "Pediatr Emerg Care",
+   "journal_full": "Pediatric emergency care",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "keywords": [],
+   "language": "eng",
+   "authors": [
+    {
+     "name": "Rivera-Sepulveda A",
+     "affiliation": "Department of Pediatrics, Nemours Children's Health, Orlando, FL."
+    },
+    {
+     "name": "Zomorrodi A",
+     "affiliation": "Department of Pediatrics, Nemours Children's Health, Wilmington, DE."
+    }
+   ],
+   "doi": "10.1097/PEC.0000000000003725",
+   "pmcid": "",
+   "entry_date": "2026-11-30",
+   "had_abstract": false,
+   "include": true,
+   "ed_link": "ED management of acute otitis media in children",
+   "exclude_reason": "",
+   "topics": [
+    "infection_fever"
+   ],
+   "design": "other",
+   "multicenter": false,
+   "pocus": false,
+   "ai": false,
+   "clinical": {
+    "impact": 1,
+    "evidence": 1,
+    "relevance": 2,
+    "novelty": 0,
+    "rationale": "Title only; likely a methodological study on antibiotic duration comparisons, but no results available.",
+    "total": 4
+   },
+   "research": {
+    "method_novelty": 1,
+    "question_novelty": 1,
+    "rigor": 1,
+    "generativity": 0,
+    "rationale": "Title only; standard methodological question, no details to assess rigor.",
+    "total": 3
+   },
+   "one_line": "Investigates potential bias in follow-up timing when comparing antibiotic durations for acute otitis media.",
+   "summary": null,
+   "methods_note": null
+  },
+  {
+   "pmid": "43108318",
+   "title": "Association between radiographic examination and emergency department length of stay in pediatric upper extremity injury.",
+   "journal": "Emerg Radiol",
+   "journal_full": "Emergency radiology",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "keywords": [
+    "Emergency department throughput",
+    "Emergency department wait times",
+    "Imaging access in pediatric ED",
+    "Pediatric upper extremity injuries",
+    "Retrospective observational study"
+   ],
+   "language": "eng",
+   "authors": [
+    {
+     "name": "Xie M",
+     "affiliation": "Department of Radiology and Diagnostic Imaging, University of Alberta, 116 St & 85 Ave, Edmonton, AB, T6G 2R3, Canada."
+    },
+    {
+     "name": "Kim JJ",
+     "affiliation": "Department of Radiology and Diagnostic Imaging, University of Alberta, 116 St & 85 Ave, Edmonton, AB, T6G 2R3, Canada. jjk2@ualberta.ca."
+    },
+    {
+     "name": "Wichuk S",
+     "affiliation": "Department of Radiology and Diagnostic Imaging, University of Alberta, 116 St & 85 Ave, Edmonton, AB, T6G 2R3, Canada."
+    },
+    {
+     "name": "Hareendranathan A",
+     "affiliation": "Department of Radiology and Diagnostic Imaging, University of Alberta, 116 St & 85 Ave, Edmonton, AB, T6G 2R3, Canada."
+    },
+    {
+     "name": "Jaremko JL",
+     "affiliation": "Department of Radiology and Diagnostic Imaging, University of Alberta, 116 St & 85 Ave, Edmonton, AB, T6G 2R3, Canada."
+    }
+   ],
+   "doi": "10.1007/s10140-026-02571-2",
+   "pmcid": "",
+   "entry_date": "2026-11-29",
+   "had_abstract": true,
+   "include": true,
+   "ed_link": "children presenting to the ED with upper extremity injury",
+   "topics": [
+    "ed_operations_quality",
+    "imaging"
+   ],
+   "design": "retrospective_cohort",
+   "multicenter": false,
+   "pocus": false,
+   "ai": false,
+   "clinical": {
+    "impact": 1,
+    "evidence": 1,
+    "relevance": 2,
+    "novelty": 0,
+    "rationale": "Quantifies how radiography adds to ED length of stay for common upper extremity injuries, informing flow interventions.",
+    "total": 4
+   },
+   "research": {
+    "method_novelty": 1,
+    "question_novelty": 1,
+    "rigor": 1,
+    "generativity": 0,
+    "rationale": "Single-center retrospective time-interval analysis; standard methods.",
+    "total": 3
+   },
+   "one_line": "Radiography for pediatric upper extremity injuries was associated with 1 hour 14 minutes longer ED stay, driven by imaging wait and report turnaround.",
+   "summary": null,
+   "methods_note": null
+  },
+  {
+   "pmid": "43107042",
+   "title": "Pediatric cannabis exposures at an academic medical center: A 23-year retrospective review.",
+   "journal": "Toxicol Rep",
+   "journal_full": "Toxicology reports",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "keywords": [
+    "Accidental ingestion",
+    "Cannabinoid toxicity",
+    "Cannabis exposure",
+    "Marijuana use",
+    "Medical marijuana",
+    "Pediatric toxicology",
+    "Vaping"
+   ],
+   "language": "eng",
+   "authors": [
+    {
+     "name": "Komp J",
+     "affiliation": "Carver College of Medicine, University of Iowa, Iowa City, IA, United States."
+    },
+    {
+     "name": "McCabe DJ",
+     "affiliation": "Department of Emergency Medicine, University of Iowa Health Care, Iowa City, IA, United States."
+    },
+    {
+     "name": "Radke JB",
+     "affiliation": "Department of Emergency Medicine, University of Iowa Health Care, Iowa City, IA, United States."
+    },
+    {
+     "name": "Wood KE",
+     "affiliation": "Stead Family Department of Pediatrics, University of Iowa Health Care, Iowa City, IA, United States."
+    },
+    {
+     "name": "Krasowski MD",
+     "affiliation": "Department of Pathology, University of Iowa Health Care, Iowa City, IA, United States."
+    }
+   ],
+   "doi": "10.1016/j.toxrep.2026.102374",
+   "pmcid": "PMC13815215",
+   "entry_date": "2026-11-29",
+   "had_abstract": true,
+   "include": true,
+   "ed_link": "children presenting to the ED with acute cannabis intoxication",
+   "exclude_reason": "",
+   "topics": [
+    "toxicology"
+   ],
+   "design": "retrospective_cohort",
+   "multicenter": false,
+   "pocus": false,
+   "ai": false,
+   "clinical": {
+    "impact": 1,
+    "evidence": 1,
+    "relevance": 2,
+    "novelty": 0,
+    "rationale": "Descriptive single-center review of pediatric cannabis exposures; reinforces known patterns and prevention needs.",
+    "total": 4
+   },
+   "research": {
+    "method_novelty": 1,
+    "question_novelty": 1,
+    "rigor": 1,
+    "generativity": 0,
+    "rationale": "Standard retrospective design; confirms existing trends; limited generalizability.",
+    "total": 3
+   },
+   "one_line": "Pediatric cannabis exposures in Iowa increased after 2018, mostly from accidental ingestion of edibles, with frequent PICU admission.",
+   "summary": null,
+   "methods_note": null
+  },
+  {
+   "pmid": "43133628",
+   "title": "Do You See What I See? A 20-Year National Analysis of Christmas-Related Ocular Trauma.",
+   "journal": "Ophthalmic Epidemiol",
+   "journal_full": "Ophthalmic epidemiology",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "keywords": [
+    "Christmas",
+    "Consumer Product Safety",
+    "Epidemiology",
+    "Holiday",
+    "ocular injury"
+   ],
+   "language": "eng",
+   "authors": [
+    {
+     "name": "Peng W",
+     "affiliation": "Division of Ophthalmology, Warren Alpert Medical School of Brown University, Providence, RI, USA."
+    },
+    {
+     "name": "Ho M",
+     "affiliation": "Division of Ophthalmology, Warren Alpert Medical School of Brown University, Providence, RI, USA."
+    },
+    {
+     "name": "Zhou J",
+     "affiliation": "Division of Ophthalmology, Warren Alpert Medical School of Brown University, Providence, RI, USA."
+    },
+    {
+     "name": "Rizzuto P",
+     "affiliation": "Division of Ophthalmology, Warren Alpert Medical School of Brown University, Providence, RI, USA."
+    }
+   ],
+   "doi": "10.1080/09286586.2026.2774123",
+   "pmcid": "",
+   "entry_date": "2026-12-04",
+   "had_abstract": true,
+   "include": true,
+   "ed_link": "ED visits for Christmas-related ocular trauma, including children",
+   "exclude_reason": "",
+   "topics": [
+    "trauma_injury"
+   ],
+   "design": "cross_sectional",
+   "multicenter": true,
+   "pocus": false,
+   "ai": false,
+   "clinical": {
+    "impact": 1,
+    "evidence": 1,
+    "relevance": 1,
+    "novelty": 0,
+    "rationale": "Descriptive epidemiology of Christmas-related ocular injuries presenting to ED; mostly minor injuries.",
+    "total": 3
+   },
+   "research": {
+    "method_novelty": 1,
+    "question_novelty": 3,
+    "rigor": 1,
+    "generativity": 1,
+    "rationale": "First national analysis of this specific seasonal injury pattern using NEISS data; descriptive only.",
+    "total": 6
+   },
+   "one_line": "Christmas-related ocular injuries peak in children under 10 and are mostly minor, with 97.8% treated and released from the ED.",
+   "summary": null,
+   "methods_note": null
+  },
+  {
+   "pmid": "43116758",
+   "title": "Temperature Associations and Direct 1- to 7-Day Emergency Care Demand Forecasting: 3-Year Hospital-Wide Time-Series Study.",
+   "journal": "JMIR AI",
+   "journal_full": "JMIR AI",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "keywords": [
+    "SARIMAX",
+    "demand forecasting",
+    "emergency department",
+    "heat",
+    "machine learning",
+    "paediatric emergency care",
+    "seasonal autoregressive integrated moving average with exogenous regressors",
+    "temperature",
+    "time series"
+   ],
+   "language": "eng",
+   "authors": [
+    {
+     "name": "Nagy A",
+     "affiliation": "Department of Epidemiology, Faculty of Health Sciences, University of Debrecen, Kassai 26, Debrecen, Hungary, 36 52 512 765 / 77428."
+    },
+    {
+     "name": "Ulambayar B",
+     "affiliation": "Department of Epidemiology, Faculty of Health Sciences, University of Debrecen, Kassai 26, Debrecen, Hungary, 36 52 512 765 / 77428."
+    },
+    {
+     "name": "Kaposi Á",
+     "affiliation": "Department of Hospital Hygiene, University of Debrecen Clinical Centre, Debrecen, Hungary."
+    },
+    {
+     "name": "Juhász É",
+     "affiliation": "Department of Pediatrics, Faculty of Medicine, University of Debrecen, Debrecen, Hungary."
+    },
+    {
+     "name": "Ujvárosy D",
+     "affiliation": "Department of Emergency Medicine, Faculty of Medicine, University of Debrecen, Debrecen, Hungary."
+    },
+    {
+     "name": "Hegedűs S",
+     "affiliation": "Coordinating Centre for Epidemiology, University of Debrecen Clinical Centre, Debrecen, Hungary."
+    },
+    {
+     "name": "Móré M",
+     "affiliation": "Institute of Social and Sociological Sciences, Faculty of Health Sciences, University of Debrecen, Nyíregyháza, Hungary."
+    },
+    {
+     "name": "Gömöri G",
+     "affiliation": "Coordinating Centre for Epidemiology, University of Debrecen Clinical Centre, Debrecen, Hungary."
+    }
+   ],
+   "doi": "10.2196/109837",
+   "pmcid": "PMC13819249",
+   "entry_date": "2026-12-01",
+   "had_abstract": true,
+   "include": true,
+   "ed_link": "emergency care demand forecasting, including pediatric emergency visits, in a multisite emergency care system",
+   "topics": [
+    "ed_operations_quality"
+   ],
+   "design": "modeling",
+   "multicenter": true,
+   "pocus": false,
+   "ai": true,
+   "clinical": {
+    "impact": 1,
+    "evidence": 1,
+    "relevance": 1,
+    "novelty": 0,
+    "rationale": "Forecasting and temperature-association findings are not yet ready to change clinical practice, but they inform ED operations planning.",
+    "total": 3
+   },
+   "research": {
+    "method_novelty": 2,
+    "question_novelty": 2,
+    "rigor": 1,
+    "generativity": 1,
+    "rationale": "Rigorous temporal validation of ML forecasting models in a multisite emergency system, with a pediatric subgroup, though single-country and exploratory for mortality.",
+    "total": 6
+   },
+   "one_line": "Extreme heat was associated with increased pediatric emergency visits, but weather data did not improve short-term ED demand forecasts.",
+   "summary": null,
+   "methods_note": null
+  },
+  {
+   "pmid": "43106273",
+   "title": "Weather- and Calendar-Aware Forecasting of Pediatric Emergency Department Demand and Adaptive Shift Optimization: A Forecast-to-Decision Evaluation.",
+   "journal": "J Med Syst",
+   "journal_full": "Journal of medical systems",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "mesh": [
+    "Humans",
+    "Emergency Service, Hospital",
+    "Weather",
+    "Forecasting",
+    "Seasons",
+    "Child",
+    "Time Factors",
+    "Prediction Algorithms"
+   ],
+   "keywords": [
+    "Alert burden",
+    "Aviation weather",
+    "Demand forecasting",
+    "Implementation evaluation",
+    "Pediatric emergency department",
+    "Physician staffing"
+   ],
+   "language": "eng",
+   "authors": [
+    {
+     "name": "Konieczka P",
+     "affiliation": "Department of Emergency Medicine, Chair of Emergency Medicine, Poznan University of Medical Sciences, Poznań, Poland. p.konieczka@ump.edu.pl."
+    },
+    {
+     "name": "Kłosiewicz T",
+     "affiliation": "Department of Medical Rescue, Chair of Emergency Medicine, Poznan University of Medical Sciences, Poznań, Poland."
+    }
+   ],
+   "doi": "10.1007/s10916-026-02494-y",
+   "pmcid": "PMC13816290",
+   "entry_date": "2026-11-28",
+   "had_abstract": true,
+   "include": true,
+   "ed_link": "pediatric ED demand forecasting and physician-hour allocation",
+   "exclude_reason": "",
+   "topics": [
+    "ed_operations_quality"
+   ],
+   "design": "modeling",
+   "multicenter": false,
+   "pocus": false,
+   "ai": false,
+   "clinical": {
+    "impact": 1,
+    "evidence": 1,
+    "relevance": 1,
+    "novelty": 0,
+    "rationale": "Negative operational study; informs staffing decisions but does not change practice.",
+    "total": 3
+   },
+   "research": {
+    "method_novelty": 2,
+    "question_novelty": 2,
+    "rigor": 1,
+    "generativity": 1,
+    "rationale": "Forecast-to-decision evaluation of weather-based demand models is an uncommon, transferable approach in PEM operations research.",
+    "total": 6
+   },
+   "one_line": "Weather-based forecasts did not clearly improve pediatric ED demand prediction or physician-hour allocation over calendar-based models.",
+   "summary": null,
+   "methods_note": null
+  },
+  {
+   "pmid": "43119108",
+   "title": "Spanish Interpreter Use in the Pediatric Emergency Department: Caregiver Experiences.",
+   "journal": "Acad Pediatr",
+   "journal_full": "Academic pediatrics",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "keywords": [
+    "Pediatric emergency medicine",
+    "Spanish-speaking caregivers",
+    "discharge communication",
+    "interpreter services",
+    "language access"
+   ],
+   "language": "eng",
+   "authors": [
+    {
+     "name": "Horeczko T",
+     "affiliation": "Department of Emergency Medicine, Harbor-UCLA Medical Center, Torrance, California, USA; David Geffen School of Medicine at UCLA, Los Angeles, CA, USA. Electronic address: thoreczko@dhs.lacounty.gov."
+    },
+    {
+     "name": "Bond K",
+     "affiliation": "Department of Emergency Medicine, Harbor-UCLA Medical Center, Torrance, California, USA. Electronic address: Kelsie.l.bond@gmail.com."
+    },
+    {
+     "name": "Saidinejad M",
+     "affiliation": "Department of Emergency Medicine, Harbor-UCLA Medical Center, Torrance, California, USA; David Geffen School of Medicine at UCLA, Los Angeles, CA, USA. Electronic address: MSaidinejad@dhs.lacounty.gov."
+    }
+   ],
+   "doi": "10.1016/j.acap.2026.103488",
+   "pmcid": "",
+   "entry_date": "2026-12-01",
+   "had_abstract": true,
+   "include": true,
+   "ed_link": "Spanish-speaking caregivers of children in the pediatric ED describing interpreter experiences during visits",
+   "exclude_reason": "",
+   "topics": [
+    "ed_operations_quality",
+    "equity_access"
+   ],
+   "design": "qualitative",
+   "multicenter": false,
+   "pocus": false,
+   "ai": false,
+   "clinical": {
+    "impact": 1,
+    "evidence": 0,
+    "relevance": 2,
+    "novelty": 0,
+    "rationale": "Qualitative caregiver experiences provide background knowledge on interpreter modality but do not directly change clinical practice.",
+    "total": 3
+   },
+   "research": {
+    "method_novelty": 1,
+    "question_novelty": 2,
+    "rigor": 1,
+    "generativity": 1,
+    "rationale": "Standard qualitative methods applied to a known question in a specific PED population, with clear implications for future language-access interventions.",
+    "total": 5
+   },
+   "one_line": "Spanish-speaking caregivers in a pediatric ED felt in-person interpreters and language-concordant clinicians enabled clearer, more interactive communication than telephone interpretation.",
+   "summary": null,
+   "methods_note": null
+  },
+  {
+   "pmid": "43118883",
+   "title": "Advanced nursing life support model in neonatal and pediatric transport: Nearly a decade of experience.",
+   "journal": "Enferm Intensiva (Engl Ed)",
+   "journal_full": "Enfermeria intensiva",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "keywords": [
+    "Bronchiolitis",
+    "Bronquiolitis",
+    "Enfermería",
+    "Interfacility transport",
+    "Nurse",
+    "Pediatrics and neonatal transport",
+    "Transporte interhospitalario",
+    "Transporte pediátrico y neonatal"
+   ],
+   "language": "eng",
+   "authors": [
+    {
+     "name": "Valín Tascón M",
+     "affiliation": "Unidades de transporte de Alta Complejidad pediátrica, Sistema de Emergencias Médicas de Cataluña (SEM), Hospital Universitario Vall d'Hebron, Barcelona, Spain."
+    },
+    {
+     "name": "Sánchez Hernández S",
+     "affiliation": "Unidades de transporte de Alta Complejidad adulto y pediátrico, Sistema de Emergencias Médicas de Cataluña (SEM), Barcelona, Spain. Electronic address: salvasanchez.h@gmail.com."
+    },
+    {
+     "name": "Fábregas Álvarez A",
+     "affiliation": "Unidades de transporte de Alta Complejidad adulto y pediátrico, Sistema de Emergencias Médicas de Cataluña (SEM), Barcelona, Spain."
+    },
+    {
+     "name": "Navarro Bolinches M",
+     "affiliation": "Unidades de transporte de Alta Complejidad pediátrica, Sistema de Emergencias Médicas de Cataluña (SEM), Hospital Sant Joan de Déu, Esplugues de Llobregat, Barcelona, Spain."
+    },
+    {
+     "name": "Viudes Sánchez J",
+     "affiliation": "Unidades de transporte de Alta Complejidad adulto y pediátrico, Sistema de Emergencias Médicas de Cataluña (SEM), Barcelona, Spain."
+    },
+    {
+     "name": "González Muñoz C",
+     "affiliation": "Coordinador Programa Alta Complejidad, Sistema de Emergencias Médicas de Cataluña (SEM), Barcelona, Spain."
+    }
+   ],
+   "doi": "10.1016/j.enfie.2026.500630",
+   "pmcid": "",
+   "entry_date": "2026-12-01",
+   "had_abstract": true,
+   "include": true,
+   "ed_link": "pediatric and neonatal interhospital transport by a specialized nurse-led unit",
+   "topics": [
+    "prehospital_ems",
+    "respiratory"
+   ],
+   "design": "retrospective_cohort",
+   "multicenter": false,
+   "pocus": false,
+   "ai": false,
+   "clinical": {
+    "impact": 1,
+    "evidence": 1,
+    "relevance": 1,
+    "novelty": 0,
+    "rationale": "Descriptive transport service experience provides background knowledge but no comparative evidence to change practice.",
+    "total": 3
+   },
+   "research": {
+    "method_novelty": 1,
+    "question_novelty": 2,
+    "rigor": 1,
+    "generativity": 1,
+    "rationale": "Standard retrospective descriptive design, but it documents a novel nurse-led transport model and calls for prospective comparative evaluation.",
+    "total": 5
+   },
+   "one_line": "A nurse-led pediatric/neonatal transport unit performed 1,102 transfers over nearly a decade, mostly infants with respiratory disease, using high-flow nasal cannula in 30.5%.",
+   "summary": null,
+   "methods_note": null
+  },
+  {
+   "pmid": "43110881",
+   "title": "Patterns and factors associated with prehospital transportation among pediatric burn patients: A five-year province-wide EMS registry study.",
+   "journal": "Burns",
+   "journal_full": "Burns : journal of the International Society for Burn Injuries",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "keywords": [
+    "Burn epidemiology",
+    "Burn mechanisms",
+    "Burn triage",
+    "Emergency Medical Services",
+    "Pediatric burns",
+    "Prehospital transportation"
+   ],
+   "language": "eng",
+   "authors": [
+    {
+     "name": "Peyravi M",
+     "affiliation": "Department of Health in Disasters and Emergencies, School of Health Management and Medical Information science, Shiraz University of Medical Sciences, Shiraz, Iran."
+    },
+    {
+     "name": "Ahmadi Marzaleh M",
+     "affiliation": "Clinical Education Research Center, Shiraz University of Medical Sciences, Shiraz, Iran."
+    },
+    {
+     "name": "Hamyali-Ainvand M",
+     "affiliation": "Student Research Committee, Shiraz University of Medical Sciences, Shiraz, Iran; Department of Health in Disasters and Emergencies, School of Health Management and Information Sciences, Shiraz University of Medical Sciences, Shiraz, Iran. Electronic address: hamyali-m@medilam.ac.ir."
+    }
+   ],
+   "doi": "10.1016/j.burns.2026.108278",
+   "pmcid": "",
+   "entry_date": "2026-11-30",
+   "had_abstract": true,
+   "include": true,
+   "ed_link": "prehospital EMS missions for pediatric burn patients and decisions to transport",
+   "exclude_reason": "",
+   "topics": [
+    "prehospital_ems",
+    "trauma_injury"
+   ],
+   "design": "cross_sectional",
+   "multicenter": true,
+   "pocus": false,
+   "ai": false,
+   "clinical": {
+    "impact": 1,
+    "evidence": 1,
+    "relevance": 1,
+    "novelty": 0,
+    "rationale": "Descriptive registry study of prehospital pediatric burn transport patterns; provides background but no direct practice change.",
+    "total": 3
+   },
+   "research": {
+    "method_novelty": 1,
+    "question_novelty": 2,
+    "rigor": 1,
+    "generativity": 1,
+    "rationale": "Province-wide EMS registry analysis of a rarely studied prehospital pediatric burn population; standard methods with sensitivity analysis.",
+    "total": 5
+   },
+   "one_line": "In a 5-year Iranian EMS registry, 17.2% of burn missions involved children; 66% were transported, with flame burns most likely to be transported.",
+   "summary": null,
+   "methods_note": null
+  },
+  {
+   "pmid": "43113899",
+   "title": "Demographic factors impacting outcomes after cranial gunshot wound: a retrospective cohort study.",
+   "journal": "Childs Nerv Syst",
+   "journal_full": "Child's nervous system : ChNS : official journal of the International Society for Pediatric Neurosurgery",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "mesh": [
+    "Humans",
+    "Male",
+    "Wounds, Gunshot",
+    "Retrospective Studies",
+    "Female",
+    "Adolescent",
+    "Child",
+    "Cohort Studies",
+    "Child, Preschool",
+    "Socioeconomic Factors"
+   ],
+   "keywords": [
+    "Injury severity",
+    "Pediatric",
+    "Socioeconomic disparity",
+    "Survival after GSW"
+   ],
+   "language": "eng",
+   "authors": [
+    {
+     "name": "Bystrom LL",
+     "affiliation": "University of Miami Miller School of Medicine, Miami, FL, USA."
+    },
+    {
+     "name": "Etienne K",
+     "affiliation": "Department of Neurological Surgery and Pediatrics, University of Miami Miller School of Medicine and Holtz Children's Hospital/Jackson Health System, Miami, FL, USA."
+    },
+    {
+     "name": "Gunda A",
+     "affiliation": "University of Miami Miller School of Medicine, Miami, FL, USA."
+    },
+    {
+     "name": "O'Neil CJ",
+     "affiliation": "Department of Surgery, Children's Mercy Kansas City, University of Missouri Kansas City School of Medicine, Kansas City, MO, USA."
+    },
+    {
+     "name": "Cobler-Lichter MD",
+     "affiliation": "Department of Surgery, Children's Mercy Kansas City, University of Missouri Kansas City School of Medicine, Kansas City, MO, USA."
+    },
+    {
+     "name": "Saberi RA",
+     "affiliation": "Department of Surgery, Children's Mercy Kansas City, University of Missouri Kansas City School of Medicine, Kansas City, MO, USA."
+    },
+    {
+     "name": "Thorson CM",
+     "affiliation": "Department of Surgery, Children's Mercy Kansas City, University of Missouri Kansas City School of Medicine, Kansas City, MO, USA."
+    },
+    {
+     "name": "McCrea HJ",
+     "affiliation": "Department of Neurological Surgery and Pediatrics, University of Miami Miller School of Medicine and Holtz Children's Hospital/Jackson Health System, Miami, FL, USA. hmccrea@med.miami.edu."
+    }
+   ],
+   "doi": "10.1007/s00381-026-07540-1",
+   "pmcid": "PMC13820265",
+   "entry_date": "2026-11-30",
+   "had_abstract": true,
+   "include": true,
+   "ed_link": "children presenting to a Level 1 trauma center with cranial gunshot wounds",
+   "exclude_reason": "",
+   "topics": [
+    "trauma_injury"
+   ],
+   "design": "retrospective_cohort",
+   "multicenter": false,
+   "pocus": false,
+   "ai": false,
+   "clinical": {
+    "impact": 1,
+    "evidence": 1,
+    "relevance": 1,
+    "novelty": 0,
+    "rationale": "Retrospective single-center study provides background on disparities but no direct practice change.",
+    "total": 3
+   },
+   "research": {
+    "method_novelty": 1,
+    "question_novelty": 1,
+    "rigor": 1,
+    "generativity": 0,
+    "rationale": "Standard retrospective analysis with small sample; confirms known disparities.",
+    "total": 3
+   },
+   "one_line": "In a single trauma center, pediatric cranial gunshot wound mortality was 41.7%, with higher injury severity among lower socioeconomic status, older age, and female patients.",
+   "summary": null,
+   "methods_note": null
+  },
+  {
+   "pmid": "43113110",
+   "title": "Emergency vs Outpatient Care for Pediatric Atopic Dermatitis: A Population-Based Study of Sociodemographic Factors and Health Care Utilization.",
+   "journal": "Pediatrics",
+   "journal_full": "Pediatrics",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "keywords": [],
+   "language": "eng",
+   "authors": [
+    {
+     "name": "Keum H",
+     "affiliation": "Dallas, TX."
+    },
+    {
+     "name": "Bird JA",
+     "affiliation": "Dallas, TX."
+    }
+   ],
+   "doi": "10.1542/peds.2026-079236IA",
+   "pmcid": "",
+   "entry_date": "2026-11-30",
+   "had_abstract": false,
+   "include": true,
+   "ed_link": "children presenting to the ED with atopic dermatitis flares",
+   "exclude_reason": "",
+   "topics": [
+    "ed_operations_quality",
+    "equity_access"
+   ],
+   "design": "cross_sectional",
+   "multicenter": true,
+   "pocus": false,
+   "ai": false,
+   "clinical": {
+    "impact": 1,
+    "evidence": 1,
+    "relevance": 1,
+    "novelty": 0,
+    "rationale": "Title only; population-based comparison of ED vs outpatient care for pediatric atopic dermatitis, relevant to ED utilization and equity but no abstract available.",
+    "total": 3
+   },
+   "research": {
+    "method_novelty": 1,
+    "question_novelty": 2,
+    "rigor": 0,
+    "generativity": 0,
+    "rationale": "Title only; standard administrative data study, no abstract to assess methods.",
+    "total": 3
+   },
+   "one_line": "A population-based study comparing emergency and outpatient care for pediatric atopic dermatitis, focusing on sociodemographic factors and health care utilization.",
+   "summary": null,
+   "methods_note": null
+  },
+  {
+   "pmid": "43110199",
+   "title": "Mechanisms of injury, concomitant diagnoses and factors associated with intraocular foreign body among pediatric open-globe injuries in the United States, 2016-2024.",
+   "journal": "J AAPOS",
+   "journal_full": "Journal of AAPOS : the official publication of the American Association for Pediatric Ophthalmology and Strabismus",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "keywords": [],
+   "language": "eng",
+   "authors": [
+    {
+     "name": "Begley TR",
+     "affiliation": "Boonshoft School of Medicine (BSOM), Wright State University, Dayton, Ohio. Electronic address: begley.40@wright.edu."
+    },
+    {
+     "name": "Rogers DL",
+     "affiliation": "Department of Ophthalmology, Nationwide Children's Hospital, Columbus, Ohio."
+    },
+    {
+     "name": "Nahhas RW",
+     "affiliation": "Boonshoft School of Medicine (BSOM), Wright State University, Dayton, Ohio; Department of Population and Public Health Sciences, Boonshoft School of Medicine, Wright State University, Dayton, Ohio; Department of Psychiatry, Boonshoft School of Medicine, Wright State University, Dayton, Ohio."
+    },
+    {
+     "name": "Vachhrajani SH",
+     "affiliation": "Boonshoft School of Medicine (BSOM), Wright State University, Dayton, Ohio; Division of Pediatric Neurosurgery, Dayton Children's Hospital, Dayton, Ohio."
+    },
+    {
+     "name": "Phamduy TT",
+     "affiliation": "Boonshoft School of Medicine (BSOM), Wright State University, Dayton, Ohio; Department of Pediatric Emergency Medicine, Dayton Children's Hospital, Dayton, Ohio."
+    }
+   ],
+   "doi": "10.1016/j.jaapos.2026.105363",
+   "pmcid": "",
+   "entry_date": "2026-11-30",
+   "had_abstract": true,
+   "include": true,
+   "ed_link": "children presenting to the ED with open-globe injuries",
+   "exclude_reason": "",
+   "topics": [
+    "trauma_injury"
+   ],
+   "design": "cross_sectional",
+   "multicenter": true,
+   "pocus": false,
+   "ai": false,
+   "clinical": {
+    "impact": 1,
+    "evidence": 1,
+    "relevance": 1,
+    "novelty": 0,
+    "rationale": "Epidemiological data on open-globe injuries and IOFB risk factors, providing background rather than direct practice change.",
+    "total": 3
+   },
+   "research": {
+    "method_novelty": 1,
+    "question_novelty": 1,
+    "rigor": 1,
+    "generativity": 0,
+    "rationale": "Standard retrospective database analysis of a known question, with adequate but not exceptional rigor.",
+    "total": 3
+   },
+   "one_line": "In a US pediatric cohort, open-globe injuries declined from 2016-2024; older age and nonpowder firearms increased odds of intraocular foreign body.",
+   "summary": null,
+   "methods_note": null
+  },
+  {
+   "pmid": "43123367",
+   "title": "Optic nerve sheath diameter-to-eyeball transverse diameter ratio by point-of-care ultrasound for non-invasive assessment of raised intracranial pressure in children: a narrative review.",
+   "journal": "Eur J Pediatr",
+   "journal_full": "European journal of pediatrics",
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ],
+   "mesh": [
+    "Humans",
+    "Optic Nerve",
+    "Ultrasonography",
+    "Child",
+    "Intracranial Hypertension",
+    "Point-of-Care Systems",
+    "Eye",
+    "Intracranial Pressure",
+    "Child, Preschool",
+    "Infant",
+    "Reproducibility of Results"
+   ],
+   "keywords": [
+    "Child",
+    "Eyeball transverse diameter",
+    "Intracranial hypertension",
+    "Neurocritical care",
+    "Optic nerve sheath diameter",
+    "Point-of-care ultrasound"
+   ],
+   "language": "eng",
+   "authors": [
+    {
+     "name": "C HP",
+     "affiliation": "Department of Pediatrics, All India Institute of Medical Sciences (AIIMS), Mangalagiri, Andhra Pradesh, India."
+    },
+    {
+     "name": "Arun Babu T",
+     "affiliation": "Department of Pediatrics, All India Institute of Medical Sciences (AIIMS), Mangalagiri, Andhra Pradesh, India. babuarun@yahoo.com."
+    }
+   ],
+   "doi": "10.1007/s00431-026-07691-y",
+   "pmcid": "",
+   "entry_date": "2026-12-02",
+   "had_abstract": true,
+   "include": true,
+   "ed_link": "children with suspected raised intracranial pressure in the ED or acute care setting",
+   "exclude_reason": "",
+   "topics": [
+    "neurology",
+    "imaging"
+   ],
+   "design": "narrative_review",
+   "multicenter": false,
+   "pocus": false,
+   "ai": false,
+   "clinical": {
+    "impact": 1,
+    "evidence": 0,
+    "relevance": 2,
+    "novelty": 0,
+    "rationale": "Useful background for ED assessment of suspected raised ICP, but a narrative review with no new data to change practice.",
+    "total": 3
+   },
+   "research": {
+    "method_novelty": 0,
+    "question_novelty": 1,
+    "rigor": 0,
+    "generativity": 1,
+    "rationale": "Maps existing evidence and identifies research gaps, but offers no original methods or data.",
+    "total": 2
+   },
+   "one_line": "A narrative review suggests the ONSD/eyeball transverse diameter ratio may improve POCUS assessment of raised ICP in children, but pediatric validation is limited.",
+   "summary": null,
+   "methods_note": null
+  },
+  {
+   "pmid": "43138174",
+   "title": "Family experiences and perspectives of 'family concern' as a component of the paediatric ESCALATION System: An explanatory sequential mixed methods study.",
+   "journal": "PLoS One",
+   "journal_full": "PloS one",
+   "pub_types": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "keywords": [],
+   "language": "eng",
+   "authors": [
+    {
+     "name": "Zgambo M",
+     "affiliation": "School of Nursing and Midwifery, Edith Cowan University, Joondalup, Western Australia, Australia."
+    },
+    {
+     "name": "Adama E",
+     "affiliation": "School of Nursing and Midwifery, Edith Cowan University, Joondalup, Western Australia, Australia."
+    },
+    {
+     "name": "Boyle E",
+     "affiliation": "Perth Children's Hospital, Nedlands, Western Australia, Australia."
+    },
+    {
+     "name": "Nelson HJ",
+     "affiliation": "Perth Children's Hospital, Nedlands, Western Australia, Australia."
+    },
+    {
+     "name": "Zhou H",
+     "affiliation": "Perth Children's Hospital, Nedlands, Western Australia, Australia."
+    },
+    {
+     "name": "Wood M",
+     "affiliation": "Consumer Reference Group, Child and Adolescent Health Service, Nedlands, Western Australia, Australia."
+    },
+    {
+     "name": "Harris T",
+     "affiliation": "Consumer Reference Group, Child and Adolescent Health Service, Nedlands, Western Australia, Australia."
+    },
+    {
+     "name": "Leslie GD",
+     "affiliation": "School of Nursing, Curtin University, Bentley, Western Australia, Australia."
+    },
+    {
+     "name": "Gill FJ",
+     "affiliation": "Perth Children's Hospital, Nedlands, Western Australia, Australia."
+    }
+   ],
+   "doi": "10.1371/journal.pone.0363881",
+   "pmcid": "",
+   "entry_date": "2026-12-04",
+   "had_abstract": true,
+   "include": true,
+   "ed_link": "families in the ED or paediatric hospital using the ESCALATION early warning system",
+   "topics": [
+    "ed_operations_quality"
+   ],
+   "design": "other",
+   "multicenter": false,
+   "pocus": false,
+   "ai": false,
+   "clinical": {
+    "impact": 1,
+    "evidence": 0,
+    "relevance": 1,
+    "novelty": 0,
+    "rationale": "Mixed-methods evaluation of a family concern component; provides background on communication barriers but no direct clinical decision impact.",
+    "total": 2
+   },
+   "research": {
+    "method_novelty": 1,
+    "question_novelty": 2,
+    "rigor": 1,
+    "generativity": 1,
+    "rationale": "Uses a validated survey and interviews to explore a novel component of an early warning system; standard design but fills a gap.",
+    "total": 5
+   },
+   "one_line": "Families generally feel comfortable raising concerns in the ESCALATION system, but staff communication can either help or hinder their voice.",
+   "summary": null,
+   "methods_note": null
+  }
+ ]
+}
